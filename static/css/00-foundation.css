@@ -1,0 +1,95 @@
+:root {
+  color-scheme: dark;
+  --ink: #f8fbff;
+  --muted: rgba(230, 236, 255, 0.68);
+  --panel: rgba(13, 15, 35, 0.66);
+  --panel-strong: rgba(10, 12, 31, 0.86);
+  --line: rgba(176, 203, 255, 0.2);
+  --violet: #8d3cff;
+  --pink: #f34fc8;
+  --blue: #3f8cff;
+  --cyan: #26e7ee;
+  --lime: #dff65a;
+  --radius: 8px;
+  --brand-carousel-duration: 30s;
+  --brand-carousel-duration-slow: 36s;
+  --brand-carousel-duration-fast: 24s;
+  --partner-marquee-duration: 34s;
+  --site-header-top: 18px;
+  --site-header-side: 24px;
+  --site-header-min-height: 76px;
+  --site-header-gap: 20px;
+  --site-header-padding-y: 8px;
+  --site-header-padding-x-start: 18px;
+  --site-header-padding-x-end: 14px;
+  --site-header-brand-column-min: 132px;
+  --site-header-account-column-min: 240px;
+  --site-brand-width: 118px;
+  --site-brand-height: 60px;
+  --header-contact-width: 174px;
+  --header-contact-height: 50px;
+  --header-contact-radius: 16px;
+  --header-contact-font-size: 14px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: #050712;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: #050712;
+  color: var(--ink);
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+}
+
+body {
+  min-width: 320px;
+  overflow-x: hidden;
+}
+
+body::before {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  content: "";
+  background:
+    radial-gradient(circle at 16% 10%, rgba(141, 60, 255, 0.26), transparent 26rem),
+    radial-gradient(circle at 88% 44%, rgba(243, 79, 200, 0.18), transparent 30rem),
+    radial-gradient(circle at 52% 100%, rgba(38, 231, 238, 0.18), transparent 28rem),
+    linear-gradient(135deg, #050716 0%, #10112b 46%, #270f3e 100%);
+}
+
+body::after {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  content: "";
+  pointer-events: none;
+  opacity: 0.18;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+  background-size: 82px 82px;
+  mask-image: radial-gradient(circle at 50% 28%, black, transparent 76%);
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}

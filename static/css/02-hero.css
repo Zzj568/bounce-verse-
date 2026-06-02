@@ -1,0 +1,200 @@
+.page-shell {
+  position: relative;
+  overflow-x: hidden;
+}
+
+.page-section {
+  scroll-margin-top: 122px;
+}
+
+.hero-section {
+  position: relative;
+  min-height: 100svh;
+  overflow: hidden;
+}
+
+.hero-section::before,
+.hero-section::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+  pointer-events: none;
+}
+
+.hero-section::before {
+  opacity: 0.62;
+  background:
+    linear-gradient(115deg, transparent 0 18%, rgba(255, 255, 255, 0.045) 18.1% 18.4%, transparent 18.5% 100%),
+    linear-gradient(58deg, transparent 0 62%, rgba(82, 146, 255, 0.08) 62.1% 62.4%, transparent 62.5% 100%);
+}
+
+.hero-section::after {
+  opacity: 0.16;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+  background-size: 82px 82px;
+  mask-image: radial-gradient(circle at 50% 50%, black, transparent 72%);
+}
+
+#effect-canvas {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: none;
+}
+
+.controls {
+  position: absolute;
+  top: 148px;
+  right: 32px;
+  z-index: 4;
+  display: flex;
+  gap: 12px;
+}
+
+.icon-button {
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgba(199, 220, 255, 0.18);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #ffffff;
+  background: rgba(16, 21, 43, 0.64);
+  box-shadow:
+    0 0 18px rgba(63, 140, 255, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.14);
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+  transition:
+    transform 160ms ease,
+    background 160ms ease,
+    box-shadow 160ms ease;
+}
+
+.icon-button:hover {
+  transform: translateY(-1px) scale(1.04);
+  background: rgba(63, 140, 255, 0.2);
+  box-shadow:
+    0 0 28px rgba(243, 79, 200, 0.32),
+    inset 0 1px 0 rgba(255, 255, 255, 0.18);
+}
+
+.icon-button:focus-visible {
+  outline: 3px solid rgba(73, 222, 255, 0.38);
+  outline-offset: 4px;
+}
+
+.icon-button svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
+.ambient-shape {
+  position: absolute;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.ambient-cube {
+  left: 6vw;
+  bottom: 10vh;
+  width: 92px;
+  height: 92px;
+  border-radius: var(--radius);
+  background: linear-gradient(135deg, rgba(45, 232, 237, 0.95), rgba(142, 68, 255, 0.8) 55%, rgba(243, 79, 200, 0.88));
+  transform: rotate(20deg) skew(-7deg);
+  opacity: 0.86;
+}
+
+.ambient-ring {
+  right: 6vw;
+  bottom: 13vh;
+  width: 142px;
+  height: 92px;
+  border: 18px solid transparent;
+  border-radius: 50%;
+  background:
+    linear-gradient(#050712, #050712) padding-box,
+    linear-gradient(135deg, #276eff, #f34fc8 54%, #ffb15f) border-box;
+  transform: rotate(-22deg);
+  opacity: 0.82;
+}
+
+.ambient-triangle {
+  right: 8vw;
+  top: 24vh;
+  width: 72px;
+  height: 72px;
+  background: linear-gradient(135deg, #42e9ed, #8d3cff 52%, #f34fc8);
+  clip-path: polygon(50% 4%, 96% 90%, 4% 90%);
+  opacity: 0.72;
+}
+
+.ambient-triangle::after {
+  position: absolute;
+  inset: 17px 18px 14px;
+  content: "";
+  background: #070817;
+  clip-path: polygon(50% 6%, 96% 90%, 4% 90%);
+}
+
+.ambient-pill {
+  left: 12vw;
+  top: 19vh;
+  width: 116px;
+  height: 74px;
+  border-radius: 32px;
+  background: linear-gradient(135deg, #6e49ff, #f34fc8);
+  transform: rotate(24deg);
+  opacity: 0.72;
+}
+
+.hero-stat-panel {
+  position: absolute;
+  left: 50%;
+  bottom: 42px;
+  z-index: 3;
+  width: min(1180px, calc(100vw - 64px));
+  transform: translateX(-50%);
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  padding: 18px;
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  background:
+    linear-gradient(rgba(12, 14, 34, 0.88), rgba(12, 14, 34, 0.88)) padding-box,
+    linear-gradient(90deg, var(--violet), var(--pink), var(--cyan), #56ea79) border-box;
+  box-shadow: 0 0 34px rgba(141, 60, 255, 0.2);
+  backdrop-filter: blur(10px);
+}
+
+.hero-stat-panel article {
+  display: grid;
+  gap: 6px;
+  padding: 10px 16px;
+}
+
+.stat-icon {
+  color: #ffffff;
+  font-size: 34px;
+  font-weight: 950;
+  line-height: 1;
+  text-shadow: 0 0 24px rgba(63, 140, 255, 0.42);
+}
+
+.hero-stat-panel strong {
+  color: rgba(248, 251, 255, 0.72);
+  font-size: 15px;
+  letter-spacing: 0;
+}

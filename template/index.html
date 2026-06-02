@@ -1,0 +1,595 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>BounceVerse</title>
+    <link rel="icon" href="/favicon.ico?v=1" type="image/x-icon" sizes="any">
+    <link rel="stylesheet" href="/static/css/main.css?v=creator-side-composite-1">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="BounceVerse home">
+        <img class="brand-logo" src="/static/images/brand/bounceverse-logo.png" alt="Bounce Verse">
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="#videos">Videos</a>
+        <a href="#creators">Creators</a>
+        <a href="#brands">Brands</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+      </nav>
+
+      <nav class="account-nav" aria-label="Contact navigation">
+        <a class="header-contact-cta" href="#contact">CONTACT US</a>
+      </nav>
+    </header>
+
+    <main class="page-shell">
+      <section class="hero-section page-section" id="home" aria-label="BounceVerse hover and scroll typography effect">
+        <canvas id="effect-canvas" aria-hidden="true"></canvas>
+
+        <div class="ambient-shape ambient-cube" aria-hidden="true"></div>
+        <div class="ambient-shape ambient-ring" aria-hidden="true"></div>
+        <div class="ambient-shape ambient-triangle" aria-hidden="true"></div>
+        <div class="ambient-shape ambient-pill" aria-hidden="true"></div>
+
+        <div class="controls">
+          <button class="icon-button" id="reset-button" type="button" aria-label="Reset view">
+            <svg viewBox="0 0 24 24" role="img" aria-hidden="true">
+              <path d="M4.75 10.4a7.5 7.5 0 1 1 1.7 6.22" />
+              <path d="M4.75 4.75v5.65h5.65" />
+            </svg>
+          </button>
+          <button class="icon-button" id="fullscreen-button" type="button" aria-label="Toggle fullscreen">
+            <svg viewBox="0 0 24 24" role="img" aria-hidden="true">
+              <path d="M8.2 4.75H4.75V8.2" />
+              <path d="M15.8 4.75h3.45V8.2" />
+              <path d="M19.25 15.8v3.45H15.8" />
+              <path d="M8.2 19.25H4.75V15.8" />
+              <path d="M4.9 4.9 9 9" />
+              <path d="m15 9 4.1-4.1" />
+              <path d="m19.1 19.1-4.1-4.1" />
+              <path d="M9 15 4.9 19.1" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="hero-stat-panel" aria-label="BounceVerse metrics">
+          <article>
+            <span class="stat-icon">1000+</span>
+            <strong>Active Creators</strong>
+          </article>
+          <article>
+            <span class="stat-icon">£50M+</span>
+            <strong>GMV Generated</strong>
+          </article>
+          <article>
+            <span class="stat-icon">500M+</span>
+            <strong>Total Views</strong>
+          </article>
+          <article>
+            <span class="stat-icon">100+</span>
+            <strong>Brand Partners</strong>
+          </article>
+        </div>
+
+      </section>
+
+      <section class="content-section about-section page-section" id="about">
+        <div class="section-copy">
+          <p class="section-kicker">About BounceVerse</p>
+          <h1>UK's leading creator economy platform</h1>
+          <p>
+            BounceVerse helps creators and brands maximize their impact through
+            innovative multi-channel strategies across TikTok, Instagram,
+            YouTube and emerging commerce platforms.
+          </p>
+          <div class="fact-grid">
+            <article><strong>58</strong><span>Key Event Facts</span></article>
+            <article><strong>50%</strong><span>Views Engagements</span></article>
+            <article><strong>700+</strong><span>Creator Campaigns</span></article>
+            <article><strong>40+</strong><span>Key Partnerships</span></article>
+          </div>
+          <h2>Mission</h2>
+          <p>
+            We connect creators, communities and brands with systems that turn
+            attention into growth, trust and measurable commercial outcomes.
+          </p>
+        </div>
+        <div class="orb-showcase" aria-hidden="true">
+          <img class="mega-orb" src="/static/images/brand/bounceverse-orb.jpg" alt="">
+          <div class="mini-cube one"></div>
+          <div class="mini-cube two"></div>
+        </div>
+      </section>
+
+      <section class="partner-section" aria-labelledby="partner-title">
+        <p class="partner-title" id="partner-title">We&rsquo;ve helped 100+ brands achieve remarkable growth</p>
+        <div class="partner-marquee" aria-label="Partner brands">
+          <div class="partner-marquee-row">
+            <div class="partner-marquee-track">
+              <span class="partner-logo partner-logo-eventbrite">eventbrite</span>
+              <span class="partner-logo partner-logo-olivia">OLIVIA BURTON</span>
+              <span class="partner-logo partner-logo-ordinary">The Ordinary.</span>
+              <span class="partner-logo partner-logo-lancome">LANC&Ocirc;ME</span>
+              <span class="partner-logo partner-logo-oppo">oppo</span>
+              <span class="partner-logo partner-logo-subway">SUBWAY</span>
+              <span class="partner-logo">ASOS</span>
+              <span class="partner-logo partner-logo-small">Charlotte Tilbury</span>
+              <span class="partner-logo">Gymshark</span>
+              <span class="partner-logo">Dyson</span>
+              <span class="partner-logo">Boohoo</span>
+              <span class="partner-logo">Samsung</span>
+              <span class="partner-logo partner-logo-small">PrettyLittleThing</span>
+              <span class="partner-logo partner-logo-small">Holland &amp; Barrett</span>
+              <span class="partner-logo">Morphe</span>
+              <span class="partner-logo">H&amp;M</span>
+              <span class="partner-logo">ZARA</span>
+              <span class="partner-logo">Nike</span>
+              <span class="partner-logo">Adidas</span>
+              <span class="partner-logo">Amazon</span>
+              <span class="partner-logo partner-logo-small">Lookfantastic</span>
+              <span class="partner-logo">Boots</span>
+              <span class="partner-logo">Sephora</span>
+              <span class="partner-logo partner-logo-small">Urban Decay</span>
+              <span class="partner-logo">CeraVe</span>
+              <span class="partner-logo">Revlon</span>
+              <span class="partner-logo">L'Or&eacute;al</span>
+              <span class="partner-logo">Maybelline</span>
+              <span class="partner-logo">Deliveroo</span>
+              <span class="partner-logo">TikTok Shop</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section services-section page-section" id="services">
+        <p class="section-kicker center">Our Services</p>
+        <h1 class="section-title">Built for creators and brands</h1>
+        <div class="service-grid">
+          <article class="service-card magenta">
+            <span class="service-icon">+</span>
+            <h2>Creator Management</h2>
+            <p>Talent strategy, content planning, negotiation and growth support for creator-led businesses.</p>
+            <a href="#contact">Learn More</a>
+          </article>
+          <article class="service-card blue">
+            <span class="service-icon">◎</span>
+            <h2>Brand Collaboration</h2>
+            <p>Campaign matchmaking, affiliate systems and launch playbooks that connect brands to culture.</p>
+            <a href="#contact">Learn More</a>
+          </article>
+          <article class="service-card lime">
+            <span class="service-icon">▣</span>
+            <h2>Content Production</h2>
+            <p>Short-form video, social assets and commerce-ready content designed to travel across platforms.</p>
+            <a href="#contact">Learn More</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section creators-section page-section" id="creators">
+        <div class="section-copy narrow">
+          <p class="section-kicker">For Creators</p>
+          <h1>Turn your influence into income</h1>
+          <p>
+            Collaborate with top brands, grow your audience and succeed in
+            e-commerce with a team built around creator momentum.
+          </p>
+          <div class="cta-row">
+            <a class="neon-cta" href="#contact">Ready to Join?</a>
+            <a class="ghost-cta" href="#services">Explore Services</a>
+          </div>
+        </div>
+        <div class="creator-visual fan-product-visual" aria-hidden="true">
+          <div class="product-story-frame">
+            <video class="product-story-video" autoplay muted loop playsinline preload="metadata">
+              <source src="/static/media/creator-product/fan-model-background.mp4" type="video/mp4">
+            </video>
+            <div class="product-story-overlay"></div>
+            <div class="product-pair-card fan-card">
+              <img src="/static/media/creator-product/fan-front.png" alt="">
+            </div>
+            <span class="product-pair-plus">+</span>
+            <div class="product-pair-card model-card">
+              <img src="/static/media/creator-product/model-front.png" alt="">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="creator-showcase-section page-section" id="top-creators" aria-labelledby="top-creators-title">
+        <span class="creator-deco creator-deco-ring ring-left" aria-hidden="true"></span>
+        <span class="creator-deco creator-deco-ring ring-right" aria-hidden="true"></span>
+        <span class="creator-deco creator-deco-capsule capsule-right" aria-hidden="true"></span>
+        <span class="creator-deco creator-deco-prism prism-left" aria-hidden="true"></span>
+        <span class="creator-deco creator-deco-hook hook-right" aria-hidden="true"></span>
+
+        <div class="creator-showcase-heading">
+          <h1 id="top-creators-title">Meet Our <span>Top Creators</span></h1>
+          <p>Join 1000+ creators turning content into cash</p>
+        </div>
+
+        <div class="top-creators-grid" aria-label="Top creator profiles">
+          <article class="top-creator-card">
+            <div class="creator-avatar-ring">
+              <img src="/static/images/creator-showcase/alex-chen.png" alt="Alex Chen">
+            </div>
+            <h2>Alex Chen</h2>
+            <ul class="creator-platform-stats" aria-label="Alex Chen platform followers">
+              <li><img src="/static/images/social-icons/tiktok.jpg" alt="TikTok"><span>250K</span></li>
+              <li><img src="/static/images/social-icons/instagram.jpg" alt="Instagram"><span>100K</span></li>
+              <li><img src="/static/images/social-icons/youtube.jpg" alt="YouTube"><span>50K</span></li>
+            </ul>
+            <p class="creator-metrics"><strong>500K+</strong> Views <span aria-hidden="true">|</span> <strong>&pound;10K+</strong> Earned</p>
+            <span class="creator-category">Beauty &amp; Fashion</span>
+          </article>
+
+          <article class="top-creator-card">
+            <div class="creator-avatar-ring">
+              <img src="/static/images/creator-showcase/mia-davis.png" alt="Mia Davis">
+            </div>
+            <h2>Mia Davis</h2>
+            <ul class="creator-platform-stats" aria-label="Mia Davis platform followers">
+              <li><img src="/static/images/social-icons/tiktok.jpg" alt="TikTok"><span>500K</span></li>
+              <li><img src="/static/images/social-icons/instagram.jpg" alt="Instagram"><span>200K</span></li>
+              <li><img src="/static/images/social-icons/youtube.jpg" alt="YouTube"><span>100K</span></li>
+            </ul>
+            <p class="creator-metrics"><strong>1.2M+</strong> Views <span aria-hidden="true">|</span> <strong>&pound;25K+</strong> Earned</p>
+            <span class="creator-category">Gaming</span>
+          </article>
+
+          <article class="top-creator-card">
+            <div class="creator-avatar-ring">
+              <img src="/static/images/creator-showcase/liam-patel.png" alt="Liam Patel">
+            </div>
+            <h2>Liam Patel</h2>
+            <ul class="creator-platform-stats" aria-label="Liam Patel platform followers">
+              <li><img src="/static/images/social-icons/tiktok.jpg" alt="TikTok"><span>300K</span></li>
+              <li><img src="/static/images/social-icons/instagram.jpg" alt="Instagram"><span>150K</span></li>
+              <li><img src="/static/images/social-icons/youtube.jpg" alt="YouTube"><span>75K</span></li>
+            </ul>
+            <p class="creator-metrics"><strong>750K+</strong> Views <span aria-hidden="true">|</span> <strong>&pound;15K+</strong> Earned</p>
+            <span class="creator-category">Lifestyle</span>
+          </article>
+
+          <article class="top-creator-card">
+            <div class="creator-avatar-ring">
+              <img src="/static/images/creator-showcase/sofia-rodriguez.png" alt="Sofia Rodriguez">
+            </div>
+            <h2>Sofia Rodriguez</h2>
+            <ul class="creator-platform-stats" aria-label="Sofia Rodriguez platform followers">
+              <li><img src="/static/images/social-icons/tiktok.jpg" alt="TikTok"><span>1.5M</span></li>
+              <li><img src="/static/images/social-icons/instagram.jpg" alt="Instagram"><span>300K</span></li>
+              <li><img src="/static/images/social-icons/youtube.jpg" alt="YouTube"><span>200K</span></li>
+            </ul>
+            <p class="creator-metrics"><strong>2M+</strong> Views <span aria-hidden="true">|</span> <strong>&pound;40K+</strong> Earned</p>
+            <span class="creator-category">Tech Reviews</span>
+          </article>
+        </div>
+
+        <article class="creator-proof-card">
+          <div class="creator-video-frame">
+            <img src="/static/images/creator-showcase/testimonial-video.jpg" alt="Emily Zhang video testimonial thumbnail">
+            <a class="creator-play-button" href="#videos" aria-label="Open video showcase"></a>
+          </div>
+          <div class="creator-testimonial-copy">
+            <span class="creator-quote-mark" aria-hidden="true">&ldquo;</span>
+            <p>Working with BounceVerse transformed my content strategy. I&rsquo;ve tripled my earnings in 6 months!</p>
+            <h2>Emily Zhang</h2>
+            <p class="creator-testimonial-meta">2M+ Followers <span aria-hidden="true">|</span> &pound;50K+ Earned</p>
+            <div class="creator-stars" aria-label="Five star rating">
+              <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+            </div>
+          </div>
+        </article>
+
+        <a class="creator-showcase-cta" href="#contact">Ready to Join?</a>
+      </section>
+
+      <section class="content-section brands-section page-section" id="brands">
+        <div class="section-copy">
+          <p class="section-kicker">For Brands</p>
+          <h1>Product stories made for social commerce</h1>
+          <p>
+            Launch with creator-led storytelling and a product wall designed to
+            feel premium, playful and instantly shoppable.
+          </p>
+          <div class="partner-strip">
+            <span>TikTok Shop Partner</span>
+            <span>Affiliate Growth</span>
+            <span>Creator Network</span>
+          </div>
+        </div>
+        <div class="brand-carousel" aria-label="Product card carousel">
+          <div class="carousel-column">
+            <div class="carousel-track">
+              <article class="carousel-card is-tall"><img src="/static/images/brand-carousel/watch-set.jpg" alt="Smart watch and earbuds product bundle"></article>
+              <article class="carousel-card"><img src="/static/images/brand-carousel/home-decor.jpg" alt="Home decor and candle product setup"></article>
+              <article class="carousel-card"><img src="/static/images/brand-carousel/skincare-set.jpg" alt="Skincare product set"></article>
+              <article class="carousel-card is-tall" aria-hidden="true"><img src="/static/images/brand-carousel/watch-set.jpg" alt=""></article>
+              <article class="carousel-card" aria-hidden="true"><img src="/static/images/brand-carousel/home-decor.jpg" alt=""></article>
+              <article class="carousel-card" aria-hidden="true"><img src="/static/images/brand-carousel/skincare-set.jpg" alt=""></article>
+            </div>
+          </div>
+          <div class="carousel-column reverse">
+            <div class="carousel-track">
+              <article class="carousel-card"><img src="/static/images/brand-carousel/smart-watch.jpg" alt="Smart watch product card"></article>
+              <article class="carousel-card is-tall"><img src="/static/images/brand-carousel/creator-tech.jpg" alt="Creator tech desk products"></article>
+              <article class="carousel-card"><img src="/static/images/brand-carousel/kitchen-blender.jpg" alt="Kitchen blender and appliance card"></article>
+              <article class="carousel-card" aria-hidden="true"><img src="/static/images/brand-carousel/smart-watch.jpg" alt=""></article>
+              <article class="carousel-card is-tall" aria-hidden="true"><img src="/static/images/brand-carousel/creator-tech.jpg" alt=""></article>
+              <article class="carousel-card" aria-hidden="true"><img src="/static/images/brand-carousel/kitchen-blender.jpg" alt=""></article>
+            </div>
+          </div>
+          <div class="carousel-column slow">
+            <div class="carousel-track">
+              <article class="carousel-card is-tall"><img src="/static/images/brand-carousel/beauty-kit.jpg" alt="Beauty product kit"></article>
+              <article class="carousel-card"><img src="/static/images/brand-carousel/fitness-mat.jpg" alt="Fitness mat and dumbbells"></article>
+              <article class="carousel-card"><img src="/static/images/brand-carousel/air-fryer.jpg" alt="Air fryer product card"></article>
+              <article class="carousel-card is-tall" aria-hidden="true"><img src="/static/images/brand-carousel/beauty-kit.jpg" alt=""></article>
+              <article class="carousel-card" aria-hidden="true"><img src="/static/images/brand-carousel/fitness-mat.jpg" alt=""></article>
+              <article class="carousel-card" aria-hidden="true"><img src="/static/images/brand-carousel/air-fryer.jpg" alt=""></article>
+            </div>
+          </div>
+          <div class="carousel-column reverse fast">
+            <div class="carousel-track">
+              <article class="carousel-card"><img src="/static/images/brand-carousel/camera-kit.jpg" alt="Camera and lens product setup"></article>
+              <article class="carousel-card is-tall"><img src="/static/images/brand-carousel/yoga-set.jpg" alt="Yoga mat and weights card"></article>
+              <article class="carousel-card"><img src="/static/images/brand-carousel/jewelry-set.jpg" alt="Jewelry product display"></article>
+              <article class="carousel-card" aria-hidden="true"><img src="/static/images/brand-carousel/camera-kit.jpg" alt=""></article>
+              <article class="carousel-card is-tall" aria-hidden="true"><img src="/static/images/brand-carousel/yoga-set.jpg" alt=""></article>
+              <article class="carousel-card" aria-hidden="true"><img src="/static/images/brand-carousel/jewelry-set.jpg" alt=""></article>
+            </div>
+          </div>
+          <div class="carousel-column slow edge">
+            <div class="carousel-track">
+              <article class="carousel-card"><img src="/static/images/brand-carousel/fashion-look.jpg" alt="Fashion outfit product card"></article>
+              <article class="carousel-card is-tall"><img src="/static/images/brand-carousel/luxury-bag.jpg" alt="Luxury handbag product card"></article>
+              <article class="carousel-card"><img src="/static/images/brand-carousel/sunglasses.jpg" alt="Sunglasses and accessories display"></article>
+              <article class="carousel-card" aria-hidden="true"><img src="/static/images/brand-carousel/fashion-look.jpg" alt=""></article>
+              <article class="carousel-card is-tall" aria-hidden="true"><img src="/static/images/brand-carousel/luxury-bag.jpg" alt=""></article>
+              <article class="carousel-card" aria-hidden="true"><img src="/static/images/brand-carousel/sunglasses.jpg" alt=""></article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="video-showcase-stage home-video-showcase page-section" id="videos">
+        <div class="showcase-star star-one" aria-hidden="true"></div>
+        <div class="showcase-star star-two" aria-hidden="true"></div>
+        <div class="showcase-star star-three" aria-hidden="true"></div>
+        <div class="showcase-star star-four" aria-hidden="true"></div>
+        <div class="showcase-orb" aria-hidden="true"></div>
+        <div class="showcase-poly" aria-hidden="true"></div>
+        <div class="showcase-cube solid" aria-hidden="true"></div>
+        <div class="showcase-cube wire" aria-hidden="true"></div>
+
+        <div class="showcase-hero" aria-labelledby="home-video-title">
+          <h1 id="home-video-title">Video Showcase</h1>
+          <p>Discover Amazing Creator Content</p>
+          <a class="showcase-cta" href="#home-featured-videos">
+            <span class="cta-play" aria-hidden="true"></span>
+            <span>Explore Videos</span>
+          </a>
+        </div>
+
+        <div class="featured-videos" id="home-featured-videos" aria-label="Featured videos">
+          <button class="carousel-arrow previous" type="button" aria-label="Previous videos">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg>
+          </button>
+
+          <div class="video-card-row">
+            <article class="showcase-video-card">
+              <div class="video-thumb gaming"><img src="/static/images/brand-carousel/creator-tech.jpg" alt="Epic gaming setup video thumbnail"><span class="card-play" aria-hidden="true"></span></div>
+              <div class="video-meta">
+                <h2>Epic Gaming<br>Moments #42</h2>
+                <div class="creator-line"><span class="avatar blue">G</span><span>GameMasterX</span></div>
+                <div class="view-count"><span class="eye-icon" aria-hidden="true"></span>125K</div>
+              </div>
+            </article>
+
+            <article class="showcase-video-card">
+              <div class="video-thumb morning"><img src="/static/images/brand-carousel/skincare-set.jpg" alt="Morning routine video thumbnail"><span class="card-play" aria-hidden="true"></span></div>
+              <div class="video-meta">
+                <h2>My Morning<br>Routine 2024</h2>
+                <div class="creator-line"><span class="avatar pink">S</span><span>SaraLife</span></div>
+                <div class="view-count"><span class="eye-icon" aria-hidden="true"></span>98K</div>
+              </div>
+            </article>
+
+            <article class="showcase-video-card">
+              <div class="video-thumb tech"><img src="/static/images/brand-carousel/camera-kit.jpg" alt="Tech setup tour video thumbnail"><span class="card-play" aria-hidden="true"></span></div>
+              <div class="video-meta">
+                <h2>Best Tech<br>Setup Tour</h2>
+                <div class="creator-line"><span class="avatar violet">T</span><span>TecliWizard</span></div>
+                <div class="view-count"><span class="eye-icon" aria-hidden="true"></span>79K</div>
+              </div>
+            </article>
+
+            <article class="showcase-video-card">
+              <div class="video-thumb streetwear"><img src="/static/images/brand-carousel/fashion-look.jpg" alt="Streetwear lookbook video thumbnail"><span class="card-play" aria-hidden="true"></span></div>
+              <div class="video-meta">
+                <h2>Streetwear<br>Lookbook 24</h2>
+                <div class="creator-line"><span class="avatar coral">S</span><span>StyleQueen</span></div>
+                <div class="view-count"><span class="eye-icon" aria-hidden="true"></span>54K</div>
+              </div>
+            </article>
+
+            <article class="showcase-video-card">
+              <div class="video-thumb recipe"><img src="/static/images/brand-carousel/kitchen-blender.jpg" alt="Pasta recipe video thumbnail"><span class="card-play" aria-hidden="true"></span></div>
+              <div class="video-meta">
+                <h2>5 Min Easy<br>Pasta Recipe</h2>
+                <div class="creator-line"><span class="avatar peach">C</span><span>ChefMike</span></div>
+                <div class="view-count"><span class="eye-icon" aria-hidden="true"></span>63K</div>
+              </div>
+            </article>
+
+            <article class="showcase-video-card">
+              <div class="video-thumb travel"><img src="/static/images/brand-carousel/sunglasses.jpg" alt="Travel vlog video thumbnail"><span class="card-play" aria-hidden="true"></span></div>
+              <div class="video-meta">
+                <h2>Bali Travel<br>Vlog 2024</h2>
+                <div class="creator-line"><span class="avatar gold">W</span><span>Wanderlust</span></div>
+                <div class="view-count"><span class="eye-icon" aria-hidden="true"></span>113K</div>
+              </div>
+            </article>
+          </div>
+
+          <button class="carousel-arrow next" type="button" aria-label="Next videos">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
+          </button>
+        </div>
+      </section>
+
+      <section class="content-section contact-section page-section" id="contact">
+        <div class="contact-orbit orbit-left" aria-hidden="true"></div>
+        <div class="contact-orbit orbit-right" aria-hidden="true"></div>
+        <div class="contact-cube cube-large" aria-hidden="true"></div>
+        <div class="contact-cube cube-small-left" aria-hidden="true"></div>
+        <div class="contact-cube cube-small-right" aria-hidden="true"></div>
+        <div class="contact-gem gem-left" aria-hidden="true"></div>
+        <div class="contact-gem gem-right" aria-hidden="true"></div>
+        <div class="contact-sphere sphere-left" aria-hidden="true"></div>
+        <div class="contact-spark spark-one" aria-hidden="true"></div>
+        <div class="contact-spark spark-two" aria-hidden="true"></div>
+        <div class="contact-spark spark-three" aria-hidden="true"></div>
+
+        <div class="contact-heading">
+          <h1>Contact Us</h1>
+          <p>
+            We&rsquo;d love to hear from you! Whether you&rsquo;re a creator,
+            brand, or partner, let&rsquo;s connect and build something
+            extraordinary together.
+          </p>
+        </div>
+
+        <div class="contact-info glass-panel contact-panel">
+          <h1>Submit Form,<br>Start <span>Growing</span></h1>
+          <div class="contact-accent-line" aria-hidden="true"><span></span></div>
+          <p>Have a question, idea, or project in mind? Reach out to us and our team will get back to you as soon as possible.</p>
+          <ul class="contact-list">
+            <li>
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 6h16v12H4z" /><path d="m4 7 8 6 8-6" /></svg>
+              </span>
+              <span class="contact-copy"><strong>Email Us</strong><span>hello@bounceverse.com</span></span>
+            </li>
+            <li>
+              <span class="contact-icon magenta" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M6.6 4.8 9 4l2 5-1.7 1.2a11 11 0 0 0 4.5 4.5L15 13l5 2-0.8 2.4c-.3.9-1.2 1.5-2.1 1.4C9.8 18.1 4.9 13.2 4.2 5.9c-.1-.9.5-1.8 1.4-2.1z" /></svg>
+              </span>
+              <span class="contact-copy"><strong>Call Us</strong><span>+1 (555) 123-4567</span></span>
+            </li>
+            <li>
+              <span class="contact-icon blue" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 21s7-5.1 7-12a7 7 0 0 0-14 0c0 6.9 7 12 7 12z" /><circle cx="12" cy="9" r="2.4" /></svg>
+              </span>
+              <span class="contact-copy"><strong>Visit Us</strong><span>123 Creator Way, Suite 500<br>Los Angeles, CA 90001, USA</span></span>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact-form glass-panel contact-panel" id="contact-form">
+          <label>
+            <span>Full Name</span>
+            <span class="field-shell">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 21a8 8 0 0 0-16 0" /><circle cx="12" cy="7" r="4" /></svg>
+              <input name="name" placeholder="Enter your full name" required>
+            </span>
+          </label>
+          <label>
+            <span>Email Address</span>
+            <span class="field-shell">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z" /><path d="m4 7 8 6 8-6" /></svg>
+              <input name="email" type="email" placeholder="Enter your email address" required>
+            </span>
+          </label>
+          <label class="wide">
+            <span>Company / Organization</span>
+            <span class="field-shell">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v16" /><path d="M9 7h1M13 7h1M9 11h1M13 11h1M9 15h1M13 15h1M3 21h18" /></svg>
+              <input name="company" placeholder="Enter your company or organization">
+            </span>
+          </label>
+          <label class="wide">
+            <span>Subject</span>
+            <span class="field-shell">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H7l-4 3 1.4-5A8 8 0 1 1 21 12z" /><path d="M8 12h.01M12 12h.01M16 12h.01" /></svg>
+              <select name="subject" required>
+                <option value="">Select a subject</option>
+                <option>Creator partnership</option>
+                <option>Brand campaign</option>
+                <option>Services inquiry</option>
+              </select>
+            </span>
+          </label>
+          <label class="wide">
+            <span>Message</span>
+            <span class="field-shell message-shell">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9" /><path d="m16.5 3.5 4 4L7 21H3v-4z" /></svg>
+              <textarea name="message" rows="5" placeholder="Tell us more about your inquiry..." required></textarea>
+            </span>
+          </label>
+          <button class="auth-submit contact-submit wide" type="submit">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4z" /><path d="M22 2 11 13" /></svg>
+            <span>Send Message</span>
+          </button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-brand">
+        <div class="footer-logo-lockup">
+          <img class="brand-logo footer-logo" src="/static/images/brand/bounceverse-logo.png" alt="Bounce Verse">
+          <strong>BounceVerse</strong>
+        </div>
+        <p>Connecting Creators. Empowering Brands. Building The Future.</p>
+      </div>
+      <nav class="footer-quick-links" aria-label="Quick links">
+        <h2>Quick Links</h2>
+        <div>
+          <a href="#home">Home</a>
+          <a href="#creators">Creators</a>
+          <a href="#about">About Us</a>
+          <a href="#brands">Brands</a>
+          <a href="#services">Services</a>
+          <a href="#contact">Contact Us</a>
+        </div>
+      </nav>
+      <nav aria-label="Legal links">
+        <h2>Legal</h2>
+        <a href="#contact">Privacy Policy</a>
+        <a href="#contact">Terms of Service</a>
+        <a href="#contact">Cookie Policy</a>
+      </nav>
+      <div class="footer-social">
+        <h2>Follow Us</h2>
+        <div class="social-row" aria-label="Social links">
+          <a class="social-link instagram image-icon" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <img src="/static/images/social-icons/instagram.jpg" alt="" aria-hidden="true">
+          </a>
+          <a class="social-link twitter image-icon" href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X">
+            <img src="/static/images/social-icons/x.jpg" alt="" aria-hidden="true">
+          </a>
+          <a class="social-link linkedin image-icon" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <img src="/static/images/social-icons/linkedin.jpg" alt="" aria-hidden="true">
+          </a>
+          <a class="social-link youtube image-icon" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+            <img src="/static/images/social-icons/youtube.jpg" alt="" aria-hidden="true">
+          </a>
+          <a class="social-link tiktok image-icon" href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+            <img src="/static/images/social-icons/tiktok.jpg" alt="" aria-hidden="true">
+          </a>
+        </div>
+      </div>
+      <p class="copyright">© 2024 BounceVerse. All rights reserved.</p>
+    </footer>
+
+    <script type="module" src="/static/js/main.js?v=mouse-depth-3d-4"></script>
+  </body>
+</html>
