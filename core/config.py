@@ -1,20 +1,20 @@
 from typing import Final
 
 
-# 品牌图片轮播动画速度（单位：秒）。数值越小，移动速度越快
+# 品牌图片轮播动画速度，单位为秒。数值越小，移动速度越快。
 BRAND_CAROUSEL_SPEED_SECONDS: Final[dict[str, float]] = {
     "default": 30,
     "slow": 36,
     "fast": 16,
 }
 
-# 控制图片轮播卡片是否显示蓝色边框
+# 控制图片轮播卡片是否显示蓝色边框。
 BRAND_CAROUSEL_IMAGE_BLUE_BORDER_ENABLED: Final[bool] = False
 
-# 合作伙伴Logo滚动展示的尺寸缩放系数。1.0 保持默认尺寸
+# 合作伙伴 Logo 滚动展示的尺寸缩放系数。1.0 保持默认尺寸。
 PARTNER_MARQUEE_LOGO_SIZE_SCALE: Final[float] = 1.5
 
-# 顶部导航容器尺寸（单位：像素）。保持紧凑布局，确保首屏核心视觉区域为英雄区
+# 顶部导航容器尺寸，单位为像素。保持紧凑布局，给语言切换与联系按钮预留空间。
 SITE_HEADER_SIZE_CONFIG: Final[dict[str, dict[str, int]]] = {
     "desktop": {
         "top": 18,
@@ -25,7 +25,7 @@ SITE_HEADER_SIZE_CONFIG: Final[dict[str, dict[str, int]]] = {
         "paddingXStart": 18,
         "paddingXEnd": 14,
         "brandColumnMin": 132,
-        "accountColumnMin": 240,
+        "accountColumnMin": 304,
         "brandWidth": 118,
         "brandHeight": 60,
         "contactWidth": 174,
@@ -42,7 +42,7 @@ SITE_HEADER_SIZE_CONFIG: Final[dict[str, dict[str, int]]] = {
         "paddingXStart": 10,
         "paddingXEnd": 10,
         "brandColumnMin": 90,
-        "accountColumnMin": 132,
+        "accountColumnMin": 220,
         "brandWidth": 90,
         "brandHeight": 54,
         "contactWidth": 132,
@@ -59,7 +59,7 @@ SITE_HEADER_SIZE_CONFIG: Final[dict[str, dict[str, int]]] = {
         "paddingXStart": 8,
         "paddingXEnd": 8,
         "brandColumnMin": 78,
-        "accountColumnMin": 118,
+        "accountColumnMin": 198,
         "brandWidth": 78,
         "brandHeight": 48,
         "contactWidth": 118,
@@ -69,7 +69,7 @@ SITE_HEADER_SIZE_CONFIG: Final[dict[str, dict[str, int]]] = {
     },
 }
 
-# 前端使用的网站品牌基础配置
+# 前端使用的网站品牌基础配置。
 BRAND_CONFIG: Final[dict[str, object]] = {
     "name": "BounceVerse",
     "logo": {
@@ -80,7 +80,7 @@ BRAND_CONFIG: Final[dict[str, object]] = {
 
 
 def get_public_config() -> dict[str, object]:
-    """返回前端调用的公共配置"""
+    """返回前端调用的公共配置。"""
     return {
         "brand": BRAND_CONFIG,
         "brandCarousel": {

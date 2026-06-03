@@ -355,6 +355,91 @@ export function initHeroCanvas({
       ny: dy / safeDistance,
     };
   }
+
+  function easeScrollProgress(value) {
+    return value * value * (3 - 2 * value);
+  }
+
+  function getSaucerProgress() {
+    return easeScrollProgress(clamp((state.scroll.value - 0.08) / 0.26, 0, 1));
+  }
+
+  function getBezierPoint(start, controlA, controlB, end, progress) {
+    const inverse = 1 - progress;
+    const inverseSquared = inverse * inverse;
+    const progressSquared = progress * progress;
+
+    return {
+      x:
+        inverseSquared * inverse * start.x +
+        3 * inverseSquared * progress * controlA.x +
+        3 * inverse * progressSquared * controlB.x +
+        progressSquared * progress * end.x,
+      y:
+        inverseSquared * inverse * start.y +
+        3 * inverseSquared * progress * controlA.y +
+        3 * inverse * progressSquared * controlB.y +
+        progressSquared * progress * end.y,
+    };
+  }
+
+  function getBezierTangent(start, controlA, controlB, end, progress) {
+    const inverse = 1 - progress;
+
+    return {
+      x:
+        3 * inverse * inverse * (controlA.x - start.x) +
+        6 * inverse * progress * (controlB.x - controlA.x) +
+        3 * progress * progress * (end.x - controlB.x),
+      y:
+        3 * inverse * inverse * (controlA.y - start.y) +
+        6 * inverse * progress * (controlB.y - controlA.y) +
+        3 * progress * progress * (end.y - controlB.y),
+    };
+  }
+
+  function transformSaucer(position, layout, mode) {
+    const baseTransform = transformLetter(position, layout, mode);
+    const progress = getSaucerProgress();
+
+    if (progress <= 0.001) {
+      return {
+        ...baseTransform,
+        alpha: 1,
+        flightProgress: 0,
+        tangentX: -1,
+        tangentY: 0,
+      };
+    }
+
+    const start = { x: baseTransform.x, y: baseTransform.y };
+    const controlA = { x: state.width * 0.88, y: state.height * 0.2 };
+    const controlB = { x: state.width * 0.66, y: state.height * 0.52 };
+    const end = { x: state.width * 0.18, y: state.height * 0.58 };
+    const point = getBezierPoint(start, controlA, controlB, end, progress);
+    const scrollOffset = clamp((state.scroll.value - 0.06) / 0.62, 0, 1.24) * state.height;
+    point.y += scrollOffset * progress;
+    const tangent = getBezierTangent(start, controlA, controlB, end, progress);
+    const tangentLength = Math.max(Math.hypot(tangent.x, tangent.y), 1);
+    const tangentX = tangent.x / tangentLength;
+    const tangentY = tangent.y / tangentLength;
+    const tangentTilt = Math.atan2(tangentY, Math.max(Math.abs(tangentX), 0.08));
+    const bank = clamp(tangentTilt * 0.58, -0.46, 0.4);
+    const swing = Math.sin(progress * Math.PI * 2) * 0.07;
+    const depth = getDepthInfluence(point.x, point.y, layout.depthRadius);
+
+    return {
+      x: point.x,
+      y: point.y,
+      rotation: lerp(baseTransform.rotation, bank, progress) + swing,
+      scale: baseTransform.scale * (1 + Math.sin(progress * Math.PI) * 0.15 - progress * 0.08),
+      depth: depth.influence,
+      alpha: 1 - progress * 0.08,
+      flightProgress: progress,
+      tangentX,
+      tangentY,
+    };
+  }
   
   function transformLetter(position, layout, mode) {
     const { scroll } = state;
@@ -523,30 +608,102 @@ export function initHeroCanvas({
       targetCtx.restore();
     });
 
+    targetCtx.restore();
+  }
+
+  function drawSaucerTrail(targetCtx, transform, layout) {
+    const progress = transform.flightProgress;
+
+    if (progress <= 0.035) {
+      return;
+    }
+
+    const strength = clamp(progress * 1.45, 0, 1) * (1 - progress * 0.18);
+    const length = clamp(layout.fontSize * (0.7 + progress * 1.18), 44, 178);
+    const startX = transform.x;
+    const startY = transform.y - layout.fontSize * 0.18 * transform.scale;
+    const endX = startX - transform.tangentX * length;
+    const endY = startY - transform.tangentY * length;
+    const bendX = -transform.tangentY * length * 0.16;
+    const bendY = transform.tangentX * length * 0.16;
+    const gradient = targetCtx.createLinearGradient(startX, startY, endX, endY);
+
+    gradient.addColorStop(0, `rgba(38, 231, 238, ${0.46 * strength})`);
+    gradient.addColorStop(0.42, `rgba(141, 60, 255, ${0.3 * strength})`);
+    gradient.addColorStop(1, "rgba(243, 79, 200, 0)");
+
+    targetCtx.save();
+    targetCtx.globalCompositeOperation = "screen";
+    targetCtx.lineCap = "round";
+    targetCtx.lineJoin = "round";
+    targetCtx.shadowColor = "rgba(38, 231, 238, 0.56)";
+    targetCtx.shadowBlur = 14 * strength;
+    targetCtx.strokeStyle = gradient;
+    targetCtx.lineWidth = clamp(layout.fontSize * 0.12, 8, 18) * strength;
+    targetCtx.beginPath();
+    targetCtx.moveTo(startX, startY);
+    targetCtx.bezierCurveTo(
+      startX - transform.tangentX * length * 0.34 + bendX,
+      startY - transform.tangentY * length * 0.34 + bendY,
+      startX - transform.tangentX * length * 0.7 - bendX * 0.36,
+      startY - transform.tangentY * length * 0.7 - bendY * 0.36,
+      endX,
+      endY,
+    );
+    targetCtx.stroke();
+
+    targetCtx.shadowBlur = 6 * strength;
+    targetCtx.strokeStyle = `rgba(255, 255, 255, ${0.32 * strength})`;
+    targetCtx.lineWidth = clamp(layout.fontSize * 0.035, 2.6, 5.6) * strength;
+    targetCtx.stroke();
+    targetCtx.restore();
+  }
+
+  function drawTitleSaucerScene(targetCtx, layout, mode = "base", options = {}) {
+    const {
+      alpha = 1,
+      chromaOffsetX = 0,
+      chromaOffsetY = 0,
+      fillStyle = mode === "base" ? "rgba(248, 251, 255, 0.88)" : "#ffffff",
+      blendMode = "source-over",
+      onlyDepth = false,
+      depthAlpha = 1,
+      shadowBlur = mode === "depth" ? 24 : 8,
+      shadowColor = mode === "depth" ? "rgba(64, 229, 255, 0.5)" : "rgba(141, 60, 255, 0.34)",
+    } = options;
     const saucerGlyph = getTitleSaucerGlyph();
 
-    if (saucerGlyph && layout.saucerPosition) {
-      const position = layout.saucerPosition;
-      const transform = transformLetter(position, layout, mode);
-      const localAlpha = onlyDepth ? alpha * clamp(transform.depth * depthAlpha, 0, 1) : alpha;
-
-      if (localAlpha > 0.012) {
-        targetCtx.save();
-        targetCtx.globalAlpha = localAlpha;
-        targetCtx.translate(
-          transform.x + chromaOffsetX * transform.depth,
-          transform.y + chromaOffsetY * transform.depth,
-        );
-        targetCtx.rotate(transform.rotation);
-        targetCtx.scale(transform.scale, transform.scale);
-        drawTitleImageGlyph(targetCtx, saucerGlyph, position, layout, {
-          fillStyle,
-          tint: mode === "chroma",
-        });
-        targetCtx.restore();
-      }
+    if (!saucerGlyph || !layout.saucerPosition) {
+      return;
     }
-  
+
+    const position = layout.saucerPosition;
+    const transform = transformSaucer(position, layout, mode);
+    const localAlpha = (onlyDepth ? alpha * clamp(transform.depth * depthAlpha, 0, 1) : alpha) * transform.alpha;
+
+    if (localAlpha <= 0.012) {
+      return;
+    }
+
+    if (!onlyDepth) {
+      drawSaucerTrail(targetCtx, transform, layout);
+    }
+
+    targetCtx.save();
+    targetCtx.globalCompositeOperation = blendMode;
+    targetCtx.globalAlpha = localAlpha;
+    targetCtx.shadowColor = shadowColor;
+    targetCtx.shadowBlur = shadowBlur;
+    targetCtx.translate(
+      transform.x + chromaOffsetX * transform.depth,
+      transform.y + chromaOffsetY * transform.depth,
+    );
+    targetCtx.rotate(transform.rotation);
+    targetCtx.scale(transform.scale, transform.scale);
+    drawTitleImageGlyph(targetCtx, saucerGlyph, position, layout, {
+      fillStyle,
+      tint: mode === "chroma",
+    });
     targetCtx.restore();
   }
   
@@ -627,6 +784,7 @@ export function initHeroCanvas({
     sourceCtx.clearRect(0, 0, width, height);
     sourceCtx.save();
     drawLetterScene(sourceCtx, layout, "ghost");
+    drawTitleSaucerScene(sourceCtx, layout, "ghost");
     drawCaption(sourceCtx, layout, "ghost", { alpha: 0.72 });
     drawScrollMark(sourceCtx, layout);
     sourceCtx.restore();
@@ -765,6 +923,12 @@ export function initHeroCanvas({
       shadowColor: "rgba(141, 60, 255, 0.26)",
       shadowBlur: 7,
     });
+    drawTitleSaucerScene(ctx, layout, "base", {
+      alpha: 0.96,
+      fillStyle: "rgba(248, 251, 255, 0.9)",
+      shadowColor: "rgba(141, 60, 255, 0.26)",
+      shadowBlur: 7,
+    });
     drawCaption(ctx, layout, "base", {
       alpha: 0.82,
       fillStyle: "rgba(226, 235, 255, 0.78)",
@@ -783,7 +947,29 @@ export function initHeroCanvas({
       shadowColor: "rgba(38, 231, 238, 0.58)",
       shadowBlur: 18,
     });
+    drawTitleSaucerScene(ctx, layout, "chroma", {
+      alpha: 0.72,
+      blendMode: "screen",
+      chromaOffsetX: -titleChroma,
+      chromaOffsetY: -titleChroma * 0.09,
+      depthAlpha: 1.24,
+      fillStyle: "#26e7ee",
+      onlyDepth: true,
+      shadowColor: "rgba(38, 231, 238, 0.58)",
+      shadowBlur: 18,
+    });
     drawLetterScene(ctx, layout, "chroma", {
+      alpha: 0.72,
+      blendMode: "screen",
+      chromaOffsetX: titleChroma,
+      chromaOffsetY: titleChroma * 0.09,
+      depthAlpha: 1.24,
+      fillStyle: "#f34fc8",
+      onlyDepth: true,
+      shadowColor: "rgba(243, 79, 200, 0.62)",
+      shadowBlur: 18,
+    });
+    drawTitleSaucerScene(ctx, layout, "chroma", {
       alpha: 0.72,
       blendMode: "screen",
       chromaOffsetX: titleChroma,
@@ -818,6 +1004,14 @@ export function initHeroCanvas({
     });
 
     drawLetterScene(ctx, layout, "depth", {
+      alpha: 1,
+      depthAlpha: 1.08,
+      fillStyle: "#ffffff",
+      onlyDepth: true,
+      shadowColor: "rgba(255, 255, 255, 0.5)",
+      shadowBlur: 25,
+    });
+    drawTitleSaucerScene(ctx, layout, "depth", {
       alpha: 1,
       depthAlpha: 1.08,
       fillStyle: "#ffffff",

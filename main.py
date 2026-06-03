@@ -9,6 +9,10 @@ from core.config import get_public_config
 
 
 BASE_DIR = Path(__file__).resolve().parent
+FRONTEND_DIST_DIR = BASE_DIR / "frontend" / "dist"
+FRONTEND_ASSETS_DIR = FRONTEND_DIST_DIR / "assets"
+LEGACY_TEMPLATE_PATH = BASE_DIR / "template" / "index.html"
+REACT_INDEX_PATH = FRONTEND_DIST_DIR / "index.html"
 
 app = FastAPI(title="Bounce Verse AI门户")
 app.add_middleware(
@@ -18,6 +22,11 @@ app.add_middleware(
     allow_headers=["*"],
 )
 app.mount("/static", StaticFiles(directory=BASE_DIR / "static"), name="static")
+app.mount(
+    "/assets",
+    StaticFiles(directory=FRONTEND_ASSETS_DIR, check_dir=False),
+    name="frontend-assets",
+)
 
 
 @app.get("/favicon.ico", include_in_schema=False)
@@ -28,7 +37,10 @@ async def favicon() -> FileResponse:
 @app.get("/")
 @app.get("/index.html")
 async def index() -> FileResponse:
-    return FileResponse(BASE_DIR / "template" / "index.html")
+    if REACT_INDEX_PATH.exists():
+        return FileResponse(REACT_INDEX_PATH)
+
+    return FileResponse(LEGACY_TEMPLATE_PATH)
 
 
 @app.get("/videos")

@@ -1,9 +1,9 @@
 @import "./00-foundation.css";
 @import "./01-header.css";
 @import "./02-hero.css";
-@import "./03-content-services.css?v=creator-side-composite-1";
+@import "./03-content-services.css";
 @import "./04-creator-showcase.css";
 @import "./05-brands-video-dialog.css";
-@import "./06-responsive-home.css?v=creator-side-composite-1";
+@import "./06-responsive-home.css";
 @import "./07-video-showcase.css";
 @import "./08-contact-footer.css";
