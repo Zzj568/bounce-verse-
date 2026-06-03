@@ -1,0 +1,246 @@
+{
+  "header": {
+    "brandAriaLabel": "BounceVerse 首页",
+    "primaryNavAriaLabel": "主导航",
+    "accountNavAriaLabel": "联系与语言导航",
+    "languageSwitcherLabel": "选择网站语言",
+    "languageOptionAriaLabel": "切换网站语言",
+    "nav": {
+      "home": "首页",
+      "videos": "视频",
+      "creators": "创作者",
+      "brands": "品牌",
+      "services": "服务",
+      "about": "关于"
+    },
+    "contact": "联系我们"
+  },
+  "hero": {
+    "ariaLabel": "BounceVerse 悬停与滚动文字效果",
+    "resetLabel": "重置视图",
+    "fullscreenLabel": "切换全屏",
+    "metricsLabel": "BounceVerse 数据指标",
+    "stats": {
+      "creators": "活跃创作者",
+      "gmv": "已创造 GMV",
+      "views": "总观看量",
+      "partners": "品牌合作伙伴"
+    }
+  },
+  "about": {
+    "kicker": "关于 BounceVerse",
+    "title": "英国领先的创作者经济平台",
+    "body": "BounceVerse 通过 TikTok、Instagram、YouTube 以及新兴电商平台的多渠道策略，帮助创作者与品牌放大影响力。",
+    "facts": {
+      "events": "关键活动洞察",
+      "engagement": "观看互动率",
+      "campaigns": "创作者活动",
+      "partnerships": "核心合作伙伴"
+    },
+    "missionTitle": "使命",
+    "missionBody": "我们连接创作者、社群与品牌，用系统把注意力转化为增长、信任和可衡量的商业结果。"
+  },
+  "partners": {
+    "title": "我们已帮助 100+ 品牌实现显著增长",
+    "ariaLabel": "合作品牌"
+  },
+  "services": {
+    "kicker": "我们的服务",
+    "title": "为创作者和品牌而建",
+    "learnMore": "了解更多",
+    "cards": {
+      "creatorManagement": {
+        "title": "创作者管理",
+        "body": "为创作者业务提供人才策略、内容规划、谈判支持和增长陪伴。"
+      },
+      "brandCollaboration": {
+        "title": "品牌合作",
+        "body": "提供活动匹配、联盟体系和发布打法，让品牌真正连接文化语境。"
+      },
+      "contentProduction": {
+        "title": "内容制作",
+        "body": "打造短视频、社交素材和适合电商转化的内容，让作品跨平台传播。"
+      }
+    }
+  },
+  "creators": {
+    "kicker": "面向创作者",
+    "title": "把影响力转化为收入",
+    "body": "与头部品牌合作，扩大你的受众，并在一支懂创作者节奏的团队支持下进入电商增长。",
+    "primaryCta": "准备加入？",
+    "secondaryCta": "探索服务"
+  },
+  "topCreators": {
+    "headingPrefix": "认识我们的",
+    "headingHighlight": "头部创作者",
+    "subtitle": "加入 1000+ 位创作者，把内容变成收入",
+    "profilesAriaLabel": "头部创作者资料",
+    "platformStatsLabel": "平台粉丝",
+    "viewsLabel": "观看量",
+    "earnedLabel": "收入",
+    "cta": "准备加入？",
+    "cards": {
+      "alexChen": {
+        "name": "Alex Chen",
+        "imageAlt": "Alex Chen",
+        "category": "美妆与时尚"
+      },
+      "miaDavis": {
+        "name": "Mia Davis",
+        "imageAlt": "Mia Davis",
+        "category": "游戏"
+      },
+      "liamPatel": {
+        "name": "Liam Patel",
+        "imageAlt": "Liam Patel",
+        "category": "生活方式"
+      },
+      "sofiaRodriguez": {
+        "name": "Sofia Rodriguez",
+        "imageAlt": "Sofia Rodriguez",
+        "category": "科技评测"
+      }
+    },
+    "testimonial": {
+      "videoAlt": "Emily Zhang 视频推荐缩略图",
+      "playLabel": "打开视频展示区",
+      "quote": "与 BounceVerse 合作彻底改变了我的内容策略。6 个月内，我的收入增长了三倍！",
+      "name": "Emily Zhang",
+      "followersLabel": "粉丝",
+      "starsLabel": "五星评价"
+    }
+  },
+  "brands": {
+    "kicker": "面向品牌",
+    "title": "为社交电商打造产品故事",
+    "body": "用创作者叙事启动增长，并用高级、好玩、可转化的产品墙，让品牌内容更像可购买的体验。",
+    "strip": {
+      "tiktokShopPartner": "TikTok Shop 合作伙伴",
+      "affiliateGrowth": "联盟增长",
+      "creatorNetwork": "创作者网络"
+    },
+    "carouselAriaLabel": "产品卡片轮播",
+    "imageAlts": {
+      "watchSet": "智能手表与耳机产品组合",
+      "homeDecor": "家居装饰与香氛产品布景",
+      "skincareSet": "护肤产品套装",
+      "smartWatch": "智能手表产品卡片",
+      "creatorTech": "创作者科技桌面产品",
+      "kitchenBlender": "厨房搅拌机与家电卡片",
+      "beautyKit": "美妆产品套装",
+      "fitnessMat": "健身垫与哑铃",
+      "airFryer": "空气炸锅产品卡片",
+      "cameraKit": "相机与镜头产品布景",
+      "yogaSet": "瑜伽垫与力量训练产品卡片",
+      "jewelrySet": "珠宝产品陈列",
+      "fashionLook": "时尚穿搭产品卡片",
+      "luxuryBag": "奢侈手袋产品卡片",
+      "sunglasses": "太阳镜与配饰陈列"
+    }
+  },
+  "video": {
+    "title": "视频展示",
+    "subtitle": "发现精彩创作者内容",
+    "cta": "探索视频",
+    "featuredAriaLabel": "精选视频",
+    "previousLabel": "上一组视频",
+    "nextLabel": "下一组视频",
+    "cards": {
+      "epicGaming": {
+        "titleLines": ["高能游戏", "瞬间 #42"],
+        "imageAlt": "高能游戏设备视频缩略图"
+      },
+      "morningRoutine": {
+        "titleLines": ["我的晨间", "护肤流程 2024"],
+        "imageAlt": "晨间护肤流程视频缩略图"
+      },
+      "techSetup": {
+        "titleLines": ["最佳科技", "桌搭展示"],
+        "imageAlt": "科技桌搭展示视频缩略图"
+      },
+      "streetwear": {
+        "titleLines": ["街头穿搭", "Lookbook 24"],
+        "imageAlt": "街头穿搭视频缩略图"
+      },
+      "pastaRecipe": {
+        "titleLines": ["5 分钟", "简单意面食谱"],
+        "imageAlt": "意面食谱视频缩略图"
+      },
+      "baliTravel": {
+        "titleLines": ["巴厘岛旅行", "Vlog 2024"],
+        "imageAlt": "旅行视频缩略图"
+      }
+    }
+  },
+  "contact": {
+    "heading": "联系我们",
+    "body": "无论你是创作者、品牌还是合作伙伴，我们都期待与你沟通，一起打造更出色的项目。",
+    "infoTitleLine1": "提交表单，",
+    "infoTitleLine2": "开启",
+    "infoTitleHighlight": "增长",
+    "infoBody": "有问题、想法或项目需求？告诉我们，你的消息会尽快得到团队回复。",
+    "contactItems": {
+      "email": {
+        "title": "邮件联系",
+        "value": "hello@bounceverse.com"
+      },
+      "phone": {
+        "title": "电话联系",
+        "value": "+1 (555) 123-4567"
+      },
+      "address": {
+        "title": "到访地址",
+        "value": "美国加州洛杉矶 Creator Way 123 号 500 室\n邮编 90001"
+      }
+    },
+    "form": {
+      "nameLabel": "姓名",
+      "namePlaceholder": "请输入你的姓名",
+      "emailLabel": "邮箱",
+      "emailPlaceholder": "请输入你的邮箱",
+      "companyLabel": "公司 / 组织",
+      "companyPlaceholder": "请输入你的公司或组织",
+      "subjectLabel": "主题",
+      "subjectPlaceholder": "请选择主题",
+      "subjectOptions": {
+        "creatorPartnership": "创作者合作",
+        "brandCampaign": "品牌活动",
+        "servicesInquiry": "服务咨询"
+      },
+      "messageLabel": "留言",
+      "messagePlaceholder": "告诉我们更多需求...",
+      "submit": "发送消息",
+      "status": "谢谢，BounceVerse 会尽快与你联系。"
+    }
+  },
+  "footer": {
+    "tagline": "连接创作者，赋能品牌，建设未来。",
+    "quickLinksAriaLabel": "快速链接",
+    "quickLinksTitle": "快速链接",
+    "quickLinks": {
+      "home": "首页",
+      "creators": "创作者",
+      "about": "关于我们",
+      "brands": "品牌",
+      "services": "服务",
+      "contact": "联系我们"
+    },
+    "legalAriaLabel": "法律链接",
+    "legalTitle": "法律",
+    "legalLinks": {
+      "privacy": "隐私政策",
+      "terms": "服务条款",
+      "cookies": "Cookie 政策"
+    },
+    "socialTitle": "关注我们",
+    "socialAriaLabel": "社交链接",
+    "socialLabels": {
+      "instagram": "Instagram",
+      "x": "X",
+      "linkedin": "LinkedIn",
+      "youtube": "YouTube",
+      "tiktok": "TikTok"
+    },
+    "copyright": "© 2024 BounceVerse. 保留所有权利。"
+  }
+}

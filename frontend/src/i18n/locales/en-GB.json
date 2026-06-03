@@ -1,0 +1,246 @@
+{
+  "header": {
+    "brandAriaLabel": "BounceVerse home",
+    "primaryNavAriaLabel": "Primary navigation",
+    "accountNavAriaLabel": "Contact and language navigation",
+    "languageSwitcherLabel": "Choose site language",
+    "languageOptionAriaLabel": "Switch site language",
+    "nav": {
+      "home": "Home",
+      "videos": "Videos",
+      "creators": "Creators",
+      "brands": "Brands",
+      "services": "Services",
+      "about": "About"
+    },
+    "contact": "CONTACT US"
+  },
+  "hero": {
+    "ariaLabel": "BounceVerse hover and scroll typography effect",
+    "resetLabel": "Reset view",
+    "fullscreenLabel": "Toggle fullscreen",
+    "metricsLabel": "BounceVerse metrics",
+    "stats": {
+      "creators": "Active Creators",
+      "gmv": "GMV Generated",
+      "views": "Total Views",
+      "partners": "Brand Partners"
+    }
+  },
+  "about": {
+    "kicker": "About BounceVerse",
+    "title": "UK's leading creator economy platform",
+    "body": "BounceVerse helps creators and brands maximize their impact through innovative multi-channel strategies across TikTok, Instagram, YouTube and emerging commerce platforms.",
+    "facts": {
+      "events": "Key Event Facts",
+      "engagement": "Views Engagements",
+      "campaigns": "Creator Campaigns",
+      "partnerships": "Key Partnerships"
+    },
+    "missionTitle": "Mission",
+    "missionBody": "We connect creators, communities and brands with systems that turn attention into growth, trust and measurable commercial outcomes."
+  },
+  "partners": {
+    "title": "We've helped 100+ brands achieve remarkable growth",
+    "ariaLabel": "Partner brands"
+  },
+  "services": {
+    "kicker": "Our Services",
+    "title": "Built for creators and brands",
+    "learnMore": "Learn More",
+    "cards": {
+      "creatorManagement": {
+        "title": "Creator Management",
+        "body": "Talent strategy, content planning, negotiation and growth support for creator-led businesses."
+      },
+      "brandCollaboration": {
+        "title": "Brand Collaboration",
+        "body": "Campaign matchmaking, affiliate systems and launch playbooks that connect brands to culture."
+      },
+      "contentProduction": {
+        "title": "Content Production",
+        "body": "Short-form video, social assets and commerce-ready content designed to travel across platforms."
+      }
+    }
+  },
+  "creators": {
+    "kicker": "For Creators",
+    "title": "Turn your influence into income",
+    "body": "Collaborate with top brands, grow your audience and succeed in e-commerce with a team built around creator momentum.",
+    "primaryCta": "Ready to Join?",
+    "secondaryCta": "Explore Services"
+  },
+  "topCreators": {
+    "headingPrefix": "Meet Our ",
+    "headingHighlight": "Top Creators",
+    "subtitle": "Join 1000+ creators turning content into cash",
+    "profilesAriaLabel": "Top creator profiles",
+    "platformStatsLabel": "platform followers",
+    "viewsLabel": "Views",
+    "earnedLabel": "Earned",
+    "cta": "Ready to Join?",
+    "cards": {
+      "alexChen": {
+        "name": "Alex Chen",
+        "imageAlt": "Alex Chen",
+        "category": "Beauty & Fashion"
+      },
+      "miaDavis": {
+        "name": "Mia Davis",
+        "imageAlt": "Mia Davis",
+        "category": "Gaming"
+      },
+      "liamPatel": {
+        "name": "Liam Patel",
+        "imageAlt": "Liam Patel",
+        "category": "Lifestyle"
+      },
+      "sofiaRodriguez": {
+        "name": "Sofia Rodriguez",
+        "imageAlt": "Sofia Rodriguez",
+        "category": "Tech Reviews"
+      }
+    },
+    "testimonial": {
+      "videoAlt": "Emily Zhang video testimonial thumbnail",
+      "playLabel": "Open video showcase",
+      "quote": "Working with BounceVerse transformed my content strategy. I've tripled my earnings in 6 months!",
+      "name": "Emily Zhang",
+      "followersLabel": "Followers",
+      "starsLabel": "Five star rating"
+    }
+  },
+  "brands": {
+    "kicker": "For Brands",
+    "title": "Product stories made for social commerce",
+    "body": "Launch with creator-led storytelling and a product wall designed to feel premium, playful and instantly shoppable.",
+    "strip": {
+      "tiktokShopPartner": "TikTok Shop Partner",
+      "affiliateGrowth": "Affiliate Growth",
+      "creatorNetwork": "Creator Network"
+    },
+    "carouselAriaLabel": "Product card carousel",
+    "imageAlts": {
+      "watchSet": "Smart watch and earbuds product bundle",
+      "homeDecor": "Home decor and candle product setup",
+      "skincareSet": "Skincare product set",
+      "smartWatch": "Smart watch product card",
+      "creatorTech": "Creator tech desk products",
+      "kitchenBlender": "Kitchen blender and appliance card",
+      "beautyKit": "Beauty product kit",
+      "fitnessMat": "Fitness mat and dumbbells",
+      "airFryer": "Air fryer product card",
+      "cameraKit": "Camera and lens product setup",
+      "yogaSet": "Yoga mat and weights card",
+      "jewelrySet": "Jewelry product display",
+      "fashionLook": "Fashion outfit product card",
+      "luxuryBag": "Luxury handbag product card",
+      "sunglasses": "Sunglasses and accessories display"
+    }
+  },
+  "video": {
+    "title": "Video Showcase",
+    "subtitle": "Discover Amazing Creator Content",
+    "cta": "Explore Videos",
+    "featuredAriaLabel": "Featured videos",
+    "previousLabel": "Previous videos",
+    "nextLabel": "Next videos",
+    "cards": {
+      "epicGaming": {
+        "titleLines": ["Epic Gaming", "Moments #42"],
+        "imageAlt": "Epic gaming setup video thumbnail"
+      },
+      "morningRoutine": {
+        "titleLines": ["My Morning", "Routine 2024"],
+        "imageAlt": "Morning routine video thumbnail"
+      },
+      "techSetup": {
+        "titleLines": ["Best Tech", "Setup Tour"],
+        "imageAlt": "Tech setup tour video thumbnail"
+      },
+      "streetwear": {
+        "titleLines": ["Streetwear", "Lookbook 24"],
+        "imageAlt": "Streetwear lookbook video thumbnail"
+      },
+      "pastaRecipe": {
+        "titleLines": ["5 Min Easy", "Pasta Recipe"],
+        "imageAlt": "Pasta recipe video thumbnail"
+      },
+      "baliTravel": {
+        "titleLines": ["Bali Travel", "Vlog 2024"],
+        "imageAlt": "Travel vlog video thumbnail"
+      }
+    }
+  },
+  "contact": {
+    "heading": "Contact Us",
+    "body": "We'd love to hear from you! Whether you're a creator, brand, or partner, let's connect and build something extraordinary together.",
+    "infoTitleLine1": "Submit Form,",
+    "infoTitleLine2": "Start ",
+    "infoTitleHighlight": "Growing",
+    "infoBody": "Have a question, idea, or project in mind? Reach out to us and our team will get back to you as soon as possible.",
+    "contactItems": {
+      "email": {
+        "title": "Email Us",
+        "value": "hello@bounceverse.com"
+      },
+      "phone": {
+        "title": "Call Us",
+        "value": "+1 (555) 123-4567"
+      },
+      "address": {
+        "title": "Visit Us",
+        "value": "123 Creator Way, Suite 500\nLos Angeles, CA 90001, USA"
+      }
+    },
+    "form": {
+      "nameLabel": "Full Name",
+      "namePlaceholder": "Enter your full name",
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "Enter your email address",
+      "companyLabel": "Company / Organization",
+      "companyPlaceholder": "Enter your company or organization",
+      "subjectLabel": "Subject",
+      "subjectPlaceholder": "Select a subject",
+      "subjectOptions": {
+        "creatorPartnership": "Creator partnership",
+        "brandCampaign": "Brand campaign",
+        "servicesInquiry": "Services inquiry"
+      },
+      "messageLabel": "Message",
+      "messagePlaceholder": "Tell us more about your inquiry...",
+      "submit": "Send Message",
+      "status": "Thanks. BounceVerse will get back to you soon."
+    }
+  },
+  "footer": {
+    "tagline": "Connecting Creators. Empowering Brands. Building The Future.",
+    "quickLinksAriaLabel": "Quick links",
+    "quickLinksTitle": "Quick Links",
+    "quickLinks": {
+      "home": "Home",
+      "creators": "Creators",
+      "about": "About Us",
+      "brands": "Brands",
+      "services": "Services",
+      "contact": "Contact Us"
+    },
+    "legalAriaLabel": "Legal links",
+    "legalTitle": "Legal",
+    "legalLinks": {
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "cookies": "Cookie Policy"
+    },
+    "socialTitle": "Follow Us",
+    "socialAriaLabel": "Social links",
+    "socialLabels": {
+      "instagram": "Instagram",
+      "x": "X",
+      "linkedin": "LinkedIn",
+      "youtube": "YouTube",
+      "tiktok": "TikTok"
+    },
+    "copyright": "© 2024 BounceVerse. All rights reserved."
+  }
+}

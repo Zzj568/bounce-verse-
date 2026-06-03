@@ -1,0 +1,246 @@
+{
+  "header": {
+    "brandAriaLabel": "Accueil BounceVerse",
+    "primaryNavAriaLabel": "Navigation principale",
+    "accountNavAriaLabel": "Navigation contact et langue",
+    "languageSwitcherLabel": "Choisir la langue du site",
+    "languageOptionAriaLabel": "Changer la langue du site",
+    "nav": {
+      "home": "Accueil",
+      "videos": "Vidéos",
+      "creators": "Créateurs",
+      "brands": "Marques",
+      "services": "Services",
+      "about": "À propos"
+    },
+    "contact": "NOUS CONTACTER"
+  },
+  "hero": {
+    "ariaLabel": "Effet typographique BounceVerse au survol et au défilement",
+    "resetLabel": "Réinitialiser la vue",
+    "fullscreenLabel": "Activer le plein écran",
+    "metricsLabel": "Indicateurs BounceVerse",
+    "stats": {
+      "creators": "Créateurs actifs",
+      "gmv": "GMV généré",
+      "views": "Vues totales",
+      "partners": "Marques partenaires"
+    }
+  },
+  "about": {
+    "kicker": "À propos de BounceVerse",
+    "title": "La plateforme leader de l'économie des créateurs au Royaume-Uni",
+    "body": "BounceVerse aide les créateurs et les marques à amplifier leur impact grâce à des stratégies multicanales innovantes sur TikTok, Instagram, YouTube et les nouvelles plateformes de commerce.",
+    "facts": {
+      "events": "Insights clés d'événements",
+      "engagement": "Engagement des vues",
+      "campaigns": "Campagnes créateurs",
+      "partnerships": "Partenariats clés"
+    },
+    "missionTitle": "Mission",
+    "missionBody": "Nous connectons créateurs, communautés et marques avec des systèmes qui transforment l'attention en croissance, en confiance et en résultats commerciaux mesurables."
+  },
+  "partners": {
+    "title": "Nous avons aidé 100+ marques à accélérer leur croissance",
+    "ariaLabel": "Marques partenaires"
+  },
+  "services": {
+    "kicker": "Nos services",
+    "title": "Conçu pour les créateurs et les marques",
+    "learnMore": "En savoir plus",
+    "cards": {
+      "creatorManagement": {
+        "title": "Gestion des créateurs",
+        "body": "Stratégie talent, planification de contenu, négociation et accompagnement de croissance pour les activités portées par les créateurs."
+      },
+      "brandCollaboration": {
+        "title": "Collaboration de marque",
+        "body": "Matching de campagnes, systèmes d'affiliation et playbooks de lancement pour connecter les marques à la culture."
+      },
+      "contentProduction": {
+        "title": "Production de contenu",
+        "body": "Vidéos courtes, assets sociaux et contenus prêts pour le commerce, pensés pour circuler sur toutes les plateformes."
+      }
+    }
+  },
+  "creators": {
+    "kicker": "Pour les créateurs",
+    "title": "Transforme ton influence en revenu",
+    "body": "Collabore avec des marques de premier plan, développe ton audience et réussis dans l'e-commerce avec une équipe pensée pour l'élan des créateurs.",
+    "primaryCta": "Prêt à nous rejoindre ?",
+    "secondaryCta": "Explorer les services"
+  },
+  "topCreators": {
+    "headingPrefix": "Découvrez nos ",
+    "headingHighlight": "meilleurs créateurs",
+    "subtitle": "Rejoignez 1000+ créateurs qui transforment le contenu en revenus",
+    "profilesAriaLabel": "Profils des meilleurs créateurs",
+    "platformStatsLabel": "abonnés sur les plateformes",
+    "viewsLabel": "Vues",
+    "earnedLabel": "Gagné",
+    "cta": "Prêt à nous rejoindre ?",
+    "cards": {
+      "alexChen": {
+        "name": "Alex Chen",
+        "imageAlt": "Alex Chen",
+        "category": "Beauté & Mode"
+      },
+      "miaDavis": {
+        "name": "Mia Davis",
+        "imageAlt": "Mia Davis",
+        "category": "Gaming"
+      },
+      "liamPatel": {
+        "name": "Liam Patel",
+        "imageAlt": "Liam Patel",
+        "category": "Lifestyle"
+      },
+      "sofiaRodriguez": {
+        "name": "Sofia Rodriguez",
+        "imageAlt": "Sofia Rodriguez",
+        "category": "Tests tech"
+      }
+    },
+    "testimonial": {
+      "videoAlt": "Miniature du témoignage vidéo d'Emily Zhang",
+      "playLabel": "Ouvrir la sélection vidéo",
+      "quote": "Travailler avec BounceVerse a transformé ma stratégie de contenu. J'ai triplé mes revenus en 6 mois !",
+      "name": "Emily Zhang",
+      "followersLabel": "Abonnés",
+      "starsLabel": "Note cinq étoiles"
+    }
+  },
+  "brands": {
+    "kicker": "Pour les marques",
+    "title": "Des histoires produit pensées pour le social commerce",
+    "body": "Lancez vos produits avec un storytelling mené par les créateurs et un mur produit premium, ludique et immédiatement shoppable.",
+    "strip": {
+      "tiktokShopPartner": "Partenaire TikTok Shop",
+      "affiliateGrowth": "Croissance affiliate",
+      "creatorNetwork": "Réseau de créateurs"
+    },
+    "carouselAriaLabel": "Carrousel de cartes produit",
+    "imageAlts": {
+      "watchSet": "Bundle produit montre connectée et écouteurs",
+      "homeDecor": "Mise en scène de décoration et bougie",
+      "skincareSet": "Set de produits skincare",
+      "smartWatch": "Carte produit montre connectée",
+      "creatorTech": "Produits tech pour créateurs sur bureau",
+      "kitchenBlender": "Carte produit blender de cuisine et appareil électroménager",
+      "beautyKit": "Kit de produits beauté",
+      "fitnessMat": "Tapis de fitness et haltères",
+      "airFryer": "Carte produit air fryer",
+      "cameraKit": "Mise en scène appareil photo et objectif",
+      "yogaSet": "Carte produit tapis de yoga et poids",
+      "jewelrySet": "Présentation de produits bijoux",
+      "fashionLook": "Carte produit tenue mode",
+      "luxuryBag": "Carte produit sac de luxe",
+      "sunglasses": "Présentation lunettes de soleil et accessoires"
+    }
+  },
+  "video": {
+    "title": "Sélection vidéo",
+    "subtitle": "Découvrez des contenus créateurs inspirants",
+    "cta": "Explorer les vidéos",
+    "featuredAriaLabel": "Vidéos mises en avant",
+    "previousLabel": "Vidéos précédentes",
+    "nextLabel": "Vidéos suivantes",
+    "cards": {
+      "epicGaming": {
+        "titleLines": ["Moments gaming", "épiques #42"],
+        "imageAlt": "Miniature vidéo d'un setup gaming épique"
+      },
+      "morningRoutine": {
+        "titleLines": ["Ma routine", "du matin 2024"],
+        "imageAlt": "Miniature vidéo d'une routine du matin"
+      },
+      "techSetup": {
+        "titleLines": ["Meilleur setup", "tech tour"],
+        "imageAlt": "Miniature vidéo d'une visite de setup tech"
+      },
+      "streetwear": {
+        "titleLines": ["Streetwear", "Lookbook 24"],
+        "imageAlt": "Miniature vidéo d'un lookbook streetwear"
+      },
+      "pastaRecipe": {
+        "titleLines": ["Recette de pâtes", "facile 5 min"],
+        "imageAlt": "Miniature vidéo d'une recette de pâtes"
+      },
+      "baliTravel": {
+        "titleLines": ["Voyage à Bali", "Vlog 2024"],
+        "imageAlt": "Miniature vidéo d'un vlog voyage"
+      }
+    }
+  },
+  "contact": {
+    "heading": "Nous contacter",
+    "body": "Nous aimerions avoir de vos nouvelles. Créateur, marque ou partenaire : échangeons et construisons quelque chose d'exceptionnel ensemble.",
+    "infoTitleLine1": "Envoyez le formulaire,",
+    "infoTitleLine2": "lancez la ",
+    "infoTitleHighlight": "croissance",
+    "infoBody": "Une question, une idée ou un projet en tête ? Contactez-nous et notre équipe vous répondra dès que possible.",
+    "contactItems": {
+      "email": {
+        "title": "Par email",
+        "value": "hello@bounceverse.com"
+      },
+      "phone": {
+        "title": "Par téléphone",
+        "value": "+1 (555) 123-4567"
+      },
+      "address": {
+        "title": "Nous rendre visite",
+        "value": "123 Creator Way, Suite 500\nLos Angeles, CA 90001, USA"
+      }
+    },
+    "form": {
+      "nameLabel": "Nom complet",
+      "namePlaceholder": "Saisissez votre nom complet",
+      "emailLabel": "Adresse email",
+      "emailPlaceholder": "Saisissez votre adresse email",
+      "companyLabel": "Entreprise / Organisation",
+      "companyPlaceholder": "Saisissez votre entreprise ou organisation",
+      "subjectLabel": "Sujet",
+      "subjectPlaceholder": "Sélectionner un sujet",
+      "subjectOptions": {
+        "creatorPartnership": "Partenariat créateur",
+        "brandCampaign": "Campagne de marque",
+        "servicesInquiry": "Demande de services"
+      },
+      "messageLabel": "Message",
+      "messagePlaceholder": "Dites-nous en plus sur votre demande...",
+      "submit": "Envoyer le message",
+      "status": "Merci. BounceVerse vous recontactera bientôt."
+    }
+  },
+  "footer": {
+    "tagline": "Connecter les créateurs. Donner de la puissance aux marques. Construire l'avenir.",
+    "quickLinksAriaLabel": "Liens rapides",
+    "quickLinksTitle": "Liens rapides",
+    "quickLinks": {
+      "home": "Accueil",
+      "creators": "Créateurs",
+      "about": "À propos",
+      "brands": "Marques",
+      "services": "Services",
+      "contact": "Contact"
+    },
+    "legalAriaLabel": "Liens légaux",
+    "legalTitle": "Légal",
+    "legalLinks": {
+      "privacy": "Politique de confidentialité",
+      "terms": "Conditions d'utilisation",
+      "cookies": "Politique cookies"
+    },
+    "socialTitle": "Suivez-nous",
+    "socialAriaLabel": "Liens sociaux",
+    "socialLabels": {
+      "instagram": "Instagram",
+      "x": "X",
+      "linkedin": "LinkedIn",
+      "youtube": "YouTube",
+      "tiktok": "TikTok"
+    },
+    "copyright": "© 2024 BounceVerse. Tous droits réservés."
+  }
+}

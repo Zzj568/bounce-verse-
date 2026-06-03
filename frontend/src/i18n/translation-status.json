@@ -1,0 +1,27 @@
+{
+  "zh-CN": {
+    "reviewStatus": "draft",
+    "sourceLocale": "en-GB",
+    "sourceHash": "73829837dab562fe78177076868029fe3df2e7560849244f3b9c002758d036f9"
+  },
+  "de-DE": {
+    "reviewStatus": "draft",
+    "sourceLocale": "en-GB",
+    "sourceHash": "73829837dab562fe78177076868029fe3df2e7560849244f3b9c002758d036f9"
+  },
+  "fr-FR": {
+    "reviewStatus": "draft",
+    "sourceLocale": "en-GB",
+    "sourceHash": "73829837dab562fe78177076868029fe3df2e7560849244f3b9c002758d036f9"
+  },
+  "ms-MY": {
+    "reviewStatus": "draft",
+    "sourceLocale": "en-GB",
+    "sourceHash": "73829837dab562fe78177076868029fe3df2e7560849244f3b9c002758d036f9"
+  },
+  "id-ID": {
+    "reviewStatus": "draft",
+    "sourceLocale": "en-GB",
+    "sourceHash": "73829837dab562fe78177076868029fe3df2e7560849244f3b9c002758d036f9"
+  }
+}

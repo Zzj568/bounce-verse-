@@ -1,0 +1,246 @@
+{
+  "header": {
+    "brandAriaLabel": "Beranda BounceVerse",
+    "primaryNavAriaLabel": "Navigasi utama",
+    "accountNavAriaLabel": "Navigasi kontak dan bahasa",
+    "languageSwitcherLabel": "Pilih bahasa situs",
+    "languageOptionAriaLabel": "Ganti bahasa situs",
+    "nav": {
+      "home": "Beranda",
+      "videos": "Video",
+      "creators": "Kreator",
+      "brands": "Brand",
+      "services": "Layanan",
+      "about": "Tentang"
+    },
+    "contact": "HUBUNGI KAMI"
+  },
+  "hero": {
+    "ariaLabel": "Efek tipografi BounceVerse saat hover dan scroll",
+    "resetLabel": "Atur ulang tampilan",
+    "fullscreenLabel": "Alihkan layar penuh",
+    "metricsLabel": "Metrik BounceVerse",
+    "stats": {
+      "creators": "Kreator Aktif",
+      "gmv": "GMV Dihasilkan",
+      "views": "Total Tayangan",
+      "partners": "Mitra Brand"
+    }
+  },
+  "about": {
+    "kicker": "Tentang BounceVerse",
+    "title": "Platform ekonomi kreator terdepan di Inggris",
+    "body": "BounceVerse membantu kreator dan brand memaksimalkan dampak melalui strategi multichannel inovatif di TikTok, Instagram, YouTube, dan platform commerce baru.",
+    "facts": {
+      "events": "Insight Event Utama",
+      "engagement": "Engagement Tayangan",
+      "campaigns": "Kampanye Kreator",
+      "partnerships": "Kemitraan Utama"
+    },
+    "missionTitle": "Misi",
+    "missionBody": "Kami menghubungkan kreator, komunitas, dan brand dengan sistem yang mengubah perhatian menjadi pertumbuhan, kepercayaan, dan hasil komersial yang terukur."
+  },
+  "partners": {
+    "title": "Kami telah membantu 100+ brand mencapai pertumbuhan luar biasa",
+    "ariaLabel": "Brand mitra"
+  },
+  "services": {
+    "kicker": "Layanan Kami",
+    "title": "Dibangun untuk kreator dan brand",
+    "learnMore": "Pelajari Lebih Lanjut",
+    "cards": {
+      "creatorManagement": {
+        "title": "Manajemen Kreator",
+        "body": "Strategi talent, perencanaan konten, negosiasi, dan dukungan pertumbuhan untuk bisnis yang dipimpin kreator."
+      },
+      "brandCollaboration": {
+        "title": "Kolaborasi Brand",
+        "body": "Pencocokan kampanye, sistem affiliate, dan playbook peluncuran yang menghubungkan brand dengan budaya."
+      },
+      "contentProduction": {
+        "title": "Produksi Konten",
+        "body": "Video pendek, aset sosial, dan konten siap commerce yang dirancang untuk bergerak lintas platform."
+      }
+    }
+  },
+  "creators": {
+    "kicker": "Untuk Kreator",
+    "title": "Ubah pengaruhmu menjadi pendapatan",
+    "body": "Berkolaborasi dengan brand teratas, kembangkan audiensmu, dan sukses di e-commerce bersama tim yang memahami momentum kreator.",
+    "primaryCta": "Siap bergabung?",
+    "secondaryCta": "Jelajahi Layanan"
+  },
+  "topCreators": {
+    "headingPrefix": "Temui ",
+    "headingHighlight": "Kreator Teratas Kami",
+    "subtitle": "Bergabung dengan 1000+ kreator yang mengubah konten menjadi pendapatan",
+    "profilesAriaLabel": "Profil kreator teratas",
+    "platformStatsLabel": "pengikut platform",
+    "viewsLabel": "Tayangan",
+    "earnedLabel": "Pendapatan",
+    "cta": "Siap bergabung?",
+    "cards": {
+      "alexChen": {
+        "name": "Alex Chen",
+        "imageAlt": "Alex Chen",
+        "category": "Kecantikan & Fashion"
+      },
+      "miaDavis": {
+        "name": "Mia Davis",
+        "imageAlt": "Mia Davis",
+        "category": "Gaming"
+      },
+      "liamPatel": {
+        "name": "Liam Patel",
+        "imageAlt": "Liam Patel",
+        "category": "Lifestyle"
+      },
+      "sofiaRodriguez": {
+        "name": "Sofia Rodriguez",
+        "imageAlt": "Sofia Rodriguez",
+        "category": "Review Teknologi"
+      }
+    },
+    "testimonial": {
+      "videoAlt": "Thumbnail testimoni video Emily Zhang",
+      "playLabel": "Buka showcase video",
+      "quote": "Bekerja sama dengan BounceVerse mengubah strategi konten saya. Dalam 6 bulan, pendapatan saya naik tiga kali lipat!",
+      "name": "Emily Zhang",
+      "followersLabel": "Pengikut",
+      "starsLabel": "Rating lima bintang"
+    }
+  },
+  "brands": {
+    "kicker": "Untuk Brand",
+    "title": "Cerita produk yang dibuat untuk social commerce",
+    "body": "Luncurkan dengan storytelling yang dipimpin kreator dan product wall yang terasa premium, playful, dan langsung bisa dibeli.",
+    "strip": {
+      "tiktokShopPartner": "Mitra TikTok Shop",
+      "affiliateGrowth": "Pertumbuhan Affiliate",
+      "creatorNetwork": "Jaringan Kreator"
+    },
+    "carouselAriaLabel": "Carousel kartu produk",
+    "imageAlts": {
+      "watchSet": "Bundle produk smartwatch dan earbud",
+      "homeDecor": "Setup produk dekorasi rumah dan lilin",
+      "skincareSet": "Set produk skincare",
+      "smartWatch": "Kartu produk smartwatch",
+      "creatorTech": "Produk teknologi kreator di meja kerja",
+      "kitchenBlender": "Kartu produk blender dapur dan peralatan rumah",
+      "beautyKit": "Kit produk kecantikan",
+      "fitnessMat": "Matras fitness dan dumbbell",
+      "airFryer": "Kartu produk air fryer",
+      "cameraKit": "Setup produk kamera dan lensa",
+      "yogaSet": "Kartu produk matras yoga dan beban",
+      "jewelrySet": "Display produk perhiasan",
+      "fashionLook": "Kartu produk outfit fashion",
+      "luxuryBag": "Kartu produk tas mewah",
+      "sunglasses": "Display kacamata hitam dan aksesori"
+    }
+  },
+  "video": {
+    "title": "Showcase Video",
+    "subtitle": "Temukan konten kreator yang menarik",
+    "cta": "Jelajahi Video",
+    "featuredAriaLabel": "Video pilihan",
+    "previousLabel": "Video sebelumnya",
+    "nextLabel": "Video berikutnya",
+    "cards": {
+      "epicGaming": {
+        "titleLines": ["Momen Gaming", "Epik #42"],
+        "imageAlt": "Thumbnail video setup gaming epik"
+      },
+      "morningRoutine": {
+        "titleLines": ["Rutinitas Pagi", "Saya 2024"],
+        "imageAlt": "Thumbnail video rutinitas pagi"
+      },
+      "techSetup": {
+        "titleLines": ["Setup Tech", "Terbaik"],
+        "imageAlt": "Thumbnail video tur setup teknologi"
+      },
+      "streetwear": {
+        "titleLines": ["Streetwear", "Lookbook 24"],
+        "imageAlt": "Thumbnail video lookbook streetwear"
+      },
+      "pastaRecipe": {
+        "titleLines": ["Resep Pasta", "Mudah 5 Menit"],
+        "imageAlt": "Thumbnail video resep pasta"
+      },
+      "baliTravel": {
+        "titleLines": ["Travel Bali", "Vlog 2024"],
+        "imageAlt": "Thumbnail video vlog perjalanan"
+      }
+    }
+  },
+  "contact": {
+    "heading": "Hubungi Kami",
+    "body": "Kami ingin mendengar dari Anda. Baik Anda kreator, brand, maupun partner, mari terhubung dan membangun sesuatu yang luar biasa bersama.",
+    "infoTitleLine1": "Kirim formulir,",
+    "infoTitleLine2": "mulai ",
+    "infoTitleHighlight": "bertumbuh",
+    "infoBody": "Punya pertanyaan, ide, atau proyek? Hubungi kami dan tim kami akan segera membalas.",
+    "contactItems": {
+      "email": {
+        "title": "Email Kami",
+        "value": "hello@bounceverse.com"
+      },
+      "phone": {
+        "title": "Telepon Kami",
+        "value": "+1 (555) 123-4567"
+      },
+      "address": {
+        "title": "Kunjungi Kami",
+        "value": "123 Creator Way, Suite 500\nLos Angeles, CA 90001, USA"
+      }
+    },
+    "form": {
+      "nameLabel": "Nama Lengkap",
+      "namePlaceholder": "Masukkan nama lengkap Anda",
+      "emailLabel": "Alamat Email",
+      "emailPlaceholder": "Masukkan alamat email Anda",
+      "companyLabel": "Perusahaan / Organisasi",
+      "companyPlaceholder": "Masukkan perusahaan atau organisasi Anda",
+      "subjectLabel": "Subjek",
+      "subjectPlaceholder": "Pilih subjek",
+      "subjectOptions": {
+        "creatorPartnership": "Kemitraan kreator",
+        "brandCampaign": "Kampanye brand",
+        "servicesInquiry": "Pertanyaan layanan"
+      },
+      "messageLabel": "Pesan",
+      "messagePlaceholder": "Ceritakan lebih lanjut tentang kebutuhan Anda...",
+      "submit": "Kirim Pesan",
+      "status": "Terima kasih. BounceVerse akan segera menghubungi Anda."
+    }
+  },
+  "footer": {
+    "tagline": "Menghubungkan Kreator. Memberdayakan Brand. Membangun Masa Depan.",
+    "quickLinksAriaLabel": "Tautan cepat",
+    "quickLinksTitle": "Tautan Cepat",
+    "quickLinks": {
+      "home": "Beranda",
+      "creators": "Kreator",
+      "about": "Tentang Kami",
+      "brands": "Brand",
+      "services": "Layanan",
+      "contact": "Hubungi Kami"
+    },
+    "legalAriaLabel": "Tautan legal",
+    "legalTitle": "Legal",
+    "legalLinks": {
+      "privacy": "Kebijakan Privasi",
+      "terms": "Ketentuan Layanan",
+      "cookies": "Kebijakan Cookie"
+    },
+    "socialTitle": "Ikuti Kami",
+    "socialAriaLabel": "Tautan sosial",
+    "socialLabels": {
+      "instagram": "Instagram",
+      "x": "X",
+      "linkedin": "LinkedIn",
+      "youtube": "YouTube",
+      "tiktok": "TikTok"
+    },
+    "copyright": "© 2024 BounceVerse. Semua hak dilindungi."
+  }
+}
