@@ -236,11 +236,12 @@
   }
 
   .partner-section {
-    padding: 42px 22px 48px;
+    padding: 42px 0 48px;
   }
 
   .partner-title {
     margin-bottom: 22px;
+    padding-inline: 22px;
     font-size: 13px;
   }
 
@@ -254,9 +255,9 @@
     --partner-logo-oppo-font-size: 26px;
     --partner-logo-subway-font-size: 20px;
     --partner-logo-small-font-size: 14px;
-    padding-inline: 16px;
-    -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
-    mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+    padding-inline: 10px;
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 3%, #000 97%, transparent);
+    mask-image: linear-gradient(90deg, transparent, #000 3%, #000 97%, transparent);
   }
 
   .partner-marquee-track {
@@ -403,7 +404,7 @@
   }
 
   .partner-section {
-    padding: 38px 16px 42px;
+    padding: 38px 0 42px;
   }
 
   .partner-marquee {
@@ -416,8 +417,8 @@
     --partner-logo-oppo-font-size: 24px;
     --partner-logo-subway-font-size: 18px;
     --partner-logo-small-font-size: 13px;
-    margin-inline: -16px;
-    padding-inline: 14px;
+    margin-inline: 0;
+    padding-inline: 8px;
   }
 
   .partner-logo {

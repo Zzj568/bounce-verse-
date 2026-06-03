@@ -133,10 +133,10 @@ export function initHeroCanvas({
     const heroRect = heroSection.getBoundingClientRect();
     const viewWidth = Math.max(320, Math.round(heroRect.width || window.innerWidth));
     const viewHeight = Math.max(480, Math.round(window.innerHeight));
-    const renderScale = viewWidth >= 1200 || viewHeight >= 900 ? 0.68 : viewWidth >= 760 ? 0.78 : 0.9;
-    const width = Math.round(viewWidth * renderScale);
-    const height = Math.round(viewHeight * renderScale);
-    const dpr = 1;
+    const renderScale = 1;
+    const width = viewWidth;
+    const height = viewHeight;
+    const dpr = clamp(window.devicePixelRatio || 1, 1, 2);
   
     state.width = width;
     state.height = height;
@@ -210,7 +210,7 @@ export function initHeroCanvas({
   function getLayout() {
     const { width, height } = state;
     const mobile = width < 680;
-    let fontSize = clamp(width * (mobile ? 0.15 : 0.118), mobile ? 42 : 72, 158);
+    let fontSize = clamp(width * (mobile ? 0.15 : 0.118), mobile ? 42 : 72, mobile ? 96 : 216);
     const baseY = height * (mobile ? 0.56 : 0.55);
     const centerX = width * 0.5;
     let font = "";
@@ -234,20 +234,19 @@ export function initHeroCanvas({
   
     measureTitle();
 
-    const maxWordWidth = Math.max(
-      width * (mobile ? 0.72 : 0.78),
-      width * (mobile ? 0.84 : 0.9) - fontSize * (mobile ? 0.42 : 0.36),
-    );
+    const titleSafeWidth = width * (mobile ? 0.92 : 0.96);
+    const scrollSpreadGuard = 1 + state.scroll.value * 0.47;
+    const maxWordWidth = titleSafeWidth / scrollSpreadGuard;
 
     if (titleVisualWidth > maxWordWidth) {
       fontSize = Math.max(mobile ? 38 : 64, fontSize * (maxWordWidth / titleVisualWidth));
       measureTitle();
     }
 
-    const captionFontSize = clamp(fontSize * 0.086, mobile ? 11 : 12, mobile ? 13 : 15);
+    const captionFontSize = clamp(fontSize * 0.086, mobile ? 11 : 13, mobile ? 14 : 18);
     const captionFont = `650 ${captionFontSize}px Arial, Helvetica, sans-serif`;
     const captionY = baseY + fontSize * (mobile ? 0.62 : 0.34);
-    const captionWidth = clamp(width * (mobile ? 0.78 : 0.56), 284, 720);
+    const captionWidth = clamp(width * (mobile ? 0.78 : 0.62), 284, mobile ? 460 : 900);
     const captionTokens = buildCaptionTokens(caption, captionFont, captionWidth, centerX, captionY, captionFontSize);
   
     const titleStartX = centerX - titleVisualWidth * 0.5;
@@ -783,15 +782,15 @@ export function initHeroCanvas({
   
     sourceCtx.clearRect(0, 0, width, height);
     sourceCtx.save();
-    drawLetterScene(sourceCtx, layout, "ghost");
-    drawTitleSaucerScene(sourceCtx, layout, "ghost");
-    drawCaption(sourceCtx, layout, "ghost", { alpha: 0.72 });
+    drawLetterScene(sourceCtx, layout, "ghost", { alpha: 0.58, shadowBlur: 5 });
+    drawTitleSaucerScene(sourceCtx, layout, "ghost", { alpha: 0.58, shadowBlur: 5 });
+    drawCaption(sourceCtx, layout, "ghost", { alpha: 0.5, shadowBlur: 4 });
     drawScrollMark(sourceCtx, layout);
     sourceCtx.restore();
   
     blurCtx.clearRect(0, 0, width, height);
     blurCtx.save();
-    blurCtx.filter = `blur(${7 + scroll.value * 4}px)`;
+    blurCtx.filter = `blur(${4 + scroll.value * 2}px)`;
     blurCtx.drawImage(sourceCanvas, 0, 0);
     blurCtx.restore();
   }
@@ -895,7 +894,7 @@ export function initHeroCanvas({
   function drawTitleGlow() {
     ctx.save();
     ctx.globalCompositeOperation = "screen";
-    ctx.globalAlpha = 0.24;
+    ctx.globalAlpha = 0.12;
     ctx.drawImage(blurCanvas, 0, 0);
     ctx.restore();
   }
@@ -903,8 +902,8 @@ export function initHeroCanvas({
   function drawOpenDepthField(layout) {
     const { pointer, width, height } = state;
     const radius = layout.depthRadius;
-    const titleChroma = clamp(layout.fontSize * 0.13, 11, 22);
-    const captionChroma = clamp(layout.captionFontSize * 1.1, 8, 14);
+    const titleChroma = clamp(layout.fontSize * 0.055, 5, 11);
+    const captionChroma = clamp(layout.captionFontSize * 0.55, 4, 7);
   
     ctx.save();
     ctx.globalCompositeOperation = "screen";
@@ -918,114 +917,114 @@ export function initHeroCanvas({
     ctx.restore();
 
     drawLetterScene(ctx, layout, "base", {
-      alpha: 0.96,
-      fillStyle: "rgba(248, 251, 255, 0.9)",
-      shadowColor: "rgba(141, 60, 255, 0.26)",
-      shadowBlur: 7,
+      alpha: 1,
+      fillStyle: "rgba(255, 255, 255, 0.96)",
+      shadowColor: "rgba(141, 60, 255, 0.18)",
+      shadowBlur: 3,
     });
     drawTitleSaucerScene(ctx, layout, "base", {
-      alpha: 0.96,
-      fillStyle: "rgba(248, 251, 255, 0.9)",
-      shadowColor: "rgba(141, 60, 255, 0.26)",
-      shadowBlur: 7,
+      alpha: 0.98,
+      fillStyle: "rgba(255, 255, 255, 0.96)",
+      shadowColor: "rgba(141, 60, 255, 0.18)",
+      shadowBlur: 3,
     });
     drawCaption(ctx, layout, "base", {
-      alpha: 0.82,
-      fillStyle: "rgba(226, 235, 255, 0.78)",
-      shadowColor: "rgba(38, 231, 238, 0.22)",
-      shadowBlur: 5,
+      alpha: 0.9,
+      fillStyle: "rgba(232, 238, 255, 0.86)",
+      shadowColor: "rgba(38, 231, 238, 0.18)",
+      shadowBlur: 3,
     });
 
     drawLetterScene(ctx, layout, "chroma", {
-      alpha: 0.72,
+      alpha: 0.3,
       blendMode: "screen",
       chromaOffsetX: -titleChroma,
       chromaOffsetY: -titleChroma * 0.09,
-      depthAlpha: 1.24,
+      depthAlpha: 0.95,
       fillStyle: "#26e7ee",
       onlyDepth: true,
-      shadowColor: "rgba(38, 231, 238, 0.58)",
-      shadowBlur: 18,
+      shadowColor: "rgba(38, 231, 238, 0.38)",
+      shadowBlur: 8,
     });
     drawTitleSaucerScene(ctx, layout, "chroma", {
-      alpha: 0.72,
+      alpha: 0.3,
       blendMode: "screen",
       chromaOffsetX: -titleChroma,
       chromaOffsetY: -titleChroma * 0.09,
-      depthAlpha: 1.24,
+      depthAlpha: 0.95,
       fillStyle: "#26e7ee",
       onlyDepth: true,
-      shadowColor: "rgba(38, 231, 238, 0.58)",
-      shadowBlur: 18,
+      shadowColor: "rgba(38, 231, 238, 0.38)",
+      shadowBlur: 8,
     });
     drawLetterScene(ctx, layout, "chroma", {
-      alpha: 0.72,
+      alpha: 0.3,
       blendMode: "screen",
       chromaOffsetX: titleChroma,
       chromaOffsetY: titleChroma * 0.09,
-      depthAlpha: 1.24,
+      depthAlpha: 0.95,
       fillStyle: "#f34fc8",
       onlyDepth: true,
-      shadowColor: "rgba(243, 79, 200, 0.62)",
-      shadowBlur: 18,
+      shadowColor: "rgba(243, 79, 200, 0.4)",
+      shadowBlur: 8,
     });
     drawTitleSaucerScene(ctx, layout, "chroma", {
-      alpha: 0.72,
+      alpha: 0.3,
       blendMode: "screen",
       chromaOffsetX: titleChroma,
       chromaOffsetY: titleChroma * 0.09,
-      depthAlpha: 1.24,
+      depthAlpha: 0.95,
       fillStyle: "#f34fc8",
       onlyDepth: true,
-      shadowColor: "rgba(243, 79, 200, 0.62)",
-      shadowBlur: 18,
+      shadowColor: "rgba(243, 79, 200, 0.4)",
+      shadowBlur: 8,
     });
     drawCaption(ctx, layout, "chroma", {
-      alpha: 0.66,
+      alpha: 0.28,
       blendMode: "screen",
       chromaOffsetX: -captionChroma,
       chromaOffsetY: -captionChroma * 0.08,
-      depthAlpha: 1.2,
+      depthAlpha: 0.9,
       fillStyle: "#26e7ee",
       onlyDepth: true,
-      shadowColor: "rgba(38, 231, 238, 0.52)",
-      shadowBlur: 9,
+      shadowColor: "rgba(38, 231, 238, 0.34)",
+      shadowBlur: 4,
     });
     drawCaption(ctx, layout, "chroma", {
-      alpha: 0.66,
+      alpha: 0.28,
       blendMode: "screen",
       chromaOffsetX: captionChroma,
       chromaOffsetY: captionChroma * 0.08,
-      depthAlpha: 1.2,
+      depthAlpha: 0.9,
       fillStyle: "#f34fc8",
       onlyDepth: true,
-      shadowColor: "rgba(243, 79, 200, 0.52)",
-      shadowBlur: 9,
+      shadowColor: "rgba(243, 79, 200, 0.34)",
+      shadowBlur: 4,
     });
 
     drawLetterScene(ctx, layout, "depth", {
-      alpha: 1,
-      depthAlpha: 1.08,
+      alpha: 0.68,
+      depthAlpha: 0.8,
       fillStyle: "#ffffff",
       onlyDepth: true,
-      shadowColor: "rgba(255, 255, 255, 0.5)",
-      shadowBlur: 25,
+      shadowColor: "rgba(255, 255, 255, 0.34)",
+      shadowBlur: 10,
     });
     drawTitleSaucerScene(ctx, layout, "depth", {
-      alpha: 1,
-      depthAlpha: 1.08,
+      alpha: 0.68,
+      depthAlpha: 0.8,
       fillStyle: "#ffffff",
       onlyDepth: true,
-      shadowColor: "rgba(255, 255, 255, 0.5)",
-      shadowBlur: 25,
+      shadowColor: "rgba(255, 255, 255, 0.34)",
+      shadowBlur: 10,
     });
     drawCaption(ctx, layout, "depth", {
-      alpha: 0.96,
-      depthAlpha: 1.08,
+      alpha: 0.62,
+      depthAlpha: 0.8,
       fillStyle: "#ffffff",
       onlyDepth: true,
-      shadowColor: "rgba(255, 255, 255, 0.38)",
-      shadowBlur: 13,
+      shadowColor: "rgba(255, 255, 255, 0.28)",
+      shadowBlur: 6,
     });
 
     ctx.save();

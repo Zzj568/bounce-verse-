@@ -29,13 +29,14 @@ const fallbackLogo = {
 };
 
 const languageStorageKey = "bounceverse-language";
+const defaultLanguage: LanguageCode = "en-GB";
 
 function getStoredLanguage(): LanguageCode {
   try {
     const normalizedLanguage = normalizeLanguageCode(window.localStorage.getItem(languageStorageKey));
-    return normalizedLanguage === "zh-CN" ? "zh-CN" : "en-GB";
+    return normalizedLanguage ?? defaultLanguage;
   } catch {
-    return "en-GB";
+    return defaultLanguage;
   }
 }
 
@@ -58,7 +59,7 @@ export function App() {
     });
 
     try {
-      window.localStorage.setItem(languageStorageKey, language === "zh-CN" ? "zh" : "en");
+      window.localStorage.setItem(languageStorageKey, language);
     } catch {
       // localStorage 不可用时，页面仍然可以正常切换语言。
     }
